@@ -1,0 +1,1001 @@
+order_id,customer_id,order_date,category,city,quantity,discount,rating,product_name,unit_price
+1,1102,05/01/2023,Tablet,Los Angeles,5,0.03,1.2,Samsung Tab S9,409.83
+2,1435,29/04/2023,Laptop,Chicago,4,0.1,1.9,Asus ZenBook,1051.71
+3,1860,09/01/2024,Laptop,Denver,4,0.31,2.5,MacBook Pro,1339.45
+4,1270,06/03/2023,Accessories,Denver,5,0.04,2.8,Keyboard,58.9
+5,1106,26/05/2023,Smartphone,Miami,3,0.03,4.9,Samsung Galaxy S24,828.6
+6,1071,12/08/2023,Tablet,Seattle,1,0.14,4.2,Amazon Fire HD,476.8
+7,1700,27/08/2023,Smartwatch,Boston,1,0.04,3.9,Samsung Galaxy Watch 6,285.44
+8,1020,26/06/2023,Smartwatch,Houston,4,0.23,3.1,Apple Watch 9,274.9
+9,1614,09/10/2023,Laptop,New York,5,0.09,4.4,Dell XPS,1090.71
+10,1121,04/03/2023,Accessories,Denver,1,0.36,2.4,Charger,50.82
+11,1466,05/08/2023,Accessories,Miami,1,0.31,3.8,Webcam,54.05
+12,1214,05/04/2024,Smartwatch,Miami,3,0.28,5,Apple Watch 9,292.08
+13,1330,15/04/2023,Tablet,Chicago,2,0.25,2.3,Amazon Fire HD,516.32
+14,1458,09/04/2023,Smartphone,Houston,4,0.35,3.7,OnePlus 12,912.05
+15,1087,25/05/2024,Tablet,San Francisco,4,0.09,4.4,Microsoft Surface Go,519.28
+16,1372,20/01/2024,Smartphone,Boston,2,0.35,4.7,OnePlus 12,851.77
+17,1099,09/02/2024,Smartwatch,Seattle,1,0.32,3.9,Samsung Galaxy Watch 6,280.71
+18,1871,01/06/2024,Smartphone,Phoenix,3,0.3,2.1,OnePlus 12,908.38
+19,1663,20/04/2024,Accessories,Chicago,3,0.22,2.3,Charger,50.8
+20,1130,12/03/2024,Laptop,Boston,4,0.1,1.1,Asus ZenBook,1021.95
+21,1661,23/01/2023,Laptop,Phoenix,3,0.17,4,Asus ZenBook,1217.69
+22,1308,18/07/2024,Smartwatch,Phoenix,2,0.32,1.2,Apple Watch 9,293.66
+23,1769,02/04/2024,Accessories,Houston,1,0.01,4.5,Keyboard,55.4
+24,1343,24/03/2023,Tablet,Houston,2,0.31,1.5,iPad Air,573.91
+25,1491,25/05/2023,Accessories,New York,5,0.1,1.7,Headphones,66.34
+26,1413,26/03/2023,Laptop,Miami,4,0.06,2.9,MacBook Pro,1078.95
+27,1805,19/03/2023,Laptop,Boston,3,0.05,4,HP Spectre,977.44
+28,1385,01/04/2024,Accessories,Chicago,5,0.01,1.6,Charger,50.44
+29,1191,01/01/2023,Accessories,Los Angeles,3,0.21,2.8,Headphones,65.48
+30,1955,20/02/2023,Laptop,Chicago,1,0.09,2.9,MacBook Pro,1055.84
+31,1276,21/03/2024,Tablet,New York,1,0.4,1.8,iPad Air,474.25
+32,1160,24/03/2024,Smartwatch,Seattle,1,0.23,1.5,Amazfit GTR 4,250.17
+33,1459,02/05/2024,Smartwatch,Miami,3,0.06,4.3,Apple Watch 9,272.55
+34,1313,03/02/2023,Accessories,Los Angeles,5,0.28,3,Keyboard,50.72
+35,1021,14/12/2023,Smartwatch,Denver,1,0.36,1.1,Samsung Galaxy Watch 6,240.64
+36,1252,05/04/2023,Laptop,Seattle,5,0.3,4.2,Lenovo ThinkPad,1192.83
+37,1747,13/03/2023,Laptop,Houston,3,0.03,4.9,HP Spectre,1219.6
+38,1856,04/07/2024,Accessories,Phoenix,5,0.36,3.4,Wireless Mouse,67.64
+39,1560,03/06/2023,Accessories,Denver,3,0.32,3,Headphones,52.12
+40,1474,07/09/2023,Accessories,Chicago,3,0.06,4.5,Charger,67.39
+41,1058,13/03/2024,Tablet,Chicago,4,0.02,4.8,Amazon Fire HD,538.58
+42,1510,28/04/2023,Smartwatch,Houston,3,0.22,4,Fitbit Sense,255.59
+43,1681,02/11/2023,Accessories,New York,3,0.06,2.8,Wireless Mouse,64.79
+44,1475,25/09/2023,Smartphone,Boston,2,0.33,3.4,Samsung Galaxy S24,868.33
+45,1699,23/02/2023,Smartphone,Denver,1,0.14,3.8,Xiaomi 14,769.82
+46,1975,24/08/2023,Laptop,Denver,4,0.37,1.8,Dell XPS,1279.57
+47,1782,24/01/2024,Smartwatch,San Francisco,4,0.23,2.8,Garmin Venu 3,252.47
+48,1189,05/02/2024,Accessories,Seattle,4,0.07,4.3,Webcam,63.34
+49,1957,30/10/2023,Smartphone,Miami,2,0.06,3.6,Samsung Galaxy S24,841.68
+50,1686,26/07/2023,Smartwatch,Seattle,3,0.23,2.6,Samsung Galaxy Watch 6,290.69
+51,1957,17/08/2023,Laptop,Boston,1,0.3,3.7,Asus ZenBook,1241.94
+52,1562,31/07/2024,Tablet,Chicago,5,0.31,1.5,Microsoft Surface Go,417.08
+53,1875,16/03/2023,Smartwatch,Chicago,3,0.11,2.6,Samsung Galaxy Watch 6,244.98
+54,1566,10/03/2024,Smartwatch,Chicago,2,0.08,4.2,Samsung Galaxy Watch 6,275.64
+55,1243,13/04/2023,Tablet,San Francisco,3,0.01,1.9,Amazon Fire HD,558.83
+56,1831,26/02/2024,Smartwatch,Chicago,3,0.27,1.7,Samsung Galaxy Watch 6,249.46
+57,1504,02/11/2023,Laptop,Boston,2,0.03,4.8,Lenovo ThinkPad,1389.48
+58,1130,08/04/2023,Laptop,Houston,4,0.17,1.8,Dell XPS,1088.48
+59,1484,01/12/2023,Tablet,Miami,4,0.24,2,Samsung Tab S9,482.12
+60,1818,10/03/2024,Accessories,Boston,1,0.37,4.9,Charger,69.57
+61,1646,22/03/2024,Smartphone,Miami,1,0.12,3.9,Google Pixel 8,1042.65
+62,1020,04/11/2023,Accessories,Boston,4,0.1,3.8,Charger,64.46
+63,1840,06/09/2023,Smartwatch,Chicago,5,0.26,4.4,Fitbit Sense,285.9
+64,1166,15/06/2023,Smartphone,Houston,3,0.25,1.5,Samsung Galaxy S24,751.96
+65,1273,25/04/2024,Tablet,Denver,5,0.13,3.8,iPad Air,573
+66,1387,01/12/2023,Tablet,Seattle,3,0.37,3,Microsoft Surface Go,464.12
+67,1600,25/06/2024,Smartphone,Phoenix,4,0.34,4.3,Google Pixel 8,784.2
+68,1315,16/04/2023,Laptop,Houston,1,0.09,3,HP Spectre,1074.9
+69,1013,16/07/2024,Smartphone,Denver,1,0.1,3.5,Samsung Galaxy S24,870.47
+70,1241,22/03/2023,Smartwatch,New York,5,0.2,2.9,Apple Watch 9,225.12
+71,1776,13/05/2023,Laptop,Boston,1,0.31,2.9,MacBook Pro,1113.87
+72,1345,18/05/2023,Tablet,New York,4,0.02,4.1,Amazon Fire HD,427
+73,1564,03/07/2023,Smartphone,Denver,5,0.28,3.5,iPhone 15,826.62
+74,1897,05/02/2024,Accessories,Houston,3,0.26,3.5,Webcam,61.73
+75,1339,26/11/2023,Accessories,Boston,1,0.09,2.8,Keyboard,58.6
+76,1091,22/05/2024,Smartwatch,Phoenix,2,0.27,3.1,Fitbit Sense,234.67
+77,1366,10/03/2023,Accessories,Chicago,1,0.38,4,Keyboard,65.91
+78,1955,29/06/2024,Smartphone,Boston,3,0.02,4.3,Samsung Galaxy S24,1041.66
+79,1454,22/02/2023,Smartphone,Boston,5,0.13,3.8,Samsung Galaxy S24,992.44
+80,1427,25/03/2024,Accessories,Houston,3,0.18,4.7,Charger,55.97
+81,1508,24/07/2023,Smartphone,Houston,2,0.36,4.3,OnePlus 12,988
+82,1775,06/05/2023,Smartwatch,Denver,4,0.38,3.2,Garmin Venu 3,215.2
+83,1942,12/02/2023,Laptop,Los Angeles,1,0.18,3.7,HP Spectre,1022.55
+84,1034,21/04/2023,Smartwatch,Boston,5,0.3,4.7,Amazfit GTR 4,234.56
+85,1205,02/07/2023,Smartwatch,Seattle,4,0.21,3.5,Fitbit Sense,280.77
+86,1080,05/04/2023,Smartphone,Boston,3,0.22,4.3,Samsung Galaxy S24,808.69
+87,1931,09/01/2024,Laptop,Denver,5,0.11,3.8,Lenovo ThinkPad,990.36
+88,1561,03/06/2024,Smartphone,Miami,4,0.09,3.2,Xiaomi 14,767.42
+89,1871,26/12/2023,Tablet,New York,5,0.12,2,Amazon Fire HD,571.75
+90,1387,08/10/2023,Smartphone,Chicago,2,0.22,2.7,Samsung Galaxy S24,948.16
+91,1001,14/07/2023,Smartphone,Los Angeles,2,0.01,4.9,iPhone 15,811.15
+92,1389,14/07/2023,Smartphone,Phoenix,1,0.36,3.6,iPhone 15,919.91
+93,1565,03/04/2023,Laptop,Phoenix,1,0.06,3.3,Lenovo ThinkPad,1213.24
+94,1105,02/03/2023,Smartphone,Phoenix,2,0.09,4.7,OnePlus 12,955.96
+95,1771,20/02/2023,Laptop,Houston,5,0.21,3.3,Dell XPS,1071.93
+96,1821,07/02/2024,Accessories,Phoenix,2,0.28,3.1,Headphones,68.75
+97,1476,05/01/2023,Tablet,Chicago,1,0.04,4,Microsoft Surface Go,461.87
+98,1702,10/04/2024,Laptop,New York,2,0.13,3.9,Lenovo ThinkPad,1293.18
+99,1401,17/06/2024,Accessories,Phoenix,2,0.39,1.8,Headphones,48.39
+100,1729,09/02/2024,Laptop,Boston,5,0.1,2.9,Lenovo ThinkPad,1138.88
+101,1555,27/05/2024,Laptop,Boston,4,0.13,2.9,MacBook Pro,1128.82
+102,1161,21/08/2023,Tablet,Houston,1,0.33,2.5,Lenovo Tab P11,508.7
+103,1201,07/06/2024,Smartwatch,Chicago,5,0.02,3.1,Fitbit Sense,207.27
+104,1957,12/12/2023,Smartwatch,New York,2,0.19,2.7,Samsung Galaxy Watch 6,279.01
+105,1995,15/02/2023,Laptop,Los Angeles,2,0.15,1.8,MacBook Pro,1064.53
+106,1269,29/06/2024,Smartphone,Denver,4,0.13,2.6,Xiaomi 14,963.73
+107,1862,19/03/2023,Accessories,New York,1,0.11,1.3,Webcam,67.28
+108,1815,14/03/2023,Smartphone,Denver,1,0.04,3.3,iPhone 15,922.28
+109,1270,06/09/2023,Smartphone,Miami,3,0.13,4.4,iPhone 15,986.72
+110,1455,16/02/2023,Laptop,Denver,1,0.02,3.9,Lenovo ThinkPad,1277.69
+111,1461,01/05/2023,Laptop,Seattle,4,0.31,2.4,Asus ZenBook,1130.65
+112,1726,02/08/2023,Laptop,Boston,3,0.16,1.3,Lenovo ThinkPad,1348.25
+113,1251,27/08/2023,Laptop,Chicago,3,0.18,1.8,Dell XPS,1101.46
+114,1701,25/02/2023,Smartwatch,San Francisco,2,0.36,3.2,Samsung Galaxy Watch 6,257.12
+115,1295,16/12/2023,Laptop,Houston,2,0.26,1.8,HP Spectre,1317.79
+116,1724,17/04/2023,Smartwatch,Seattle,1,0,3.2,Amazfit GTR 4,237.9
+117,1719,17/02/2023,Smartwatch,Denver,3,0.38,1.9,Samsung Galaxy Watch 6,230.28
+118,1748,26/07/2024,Laptop,Phoenix,2,0.09,4.4,HP Spectre,1180.49
+119,1337,03/12/2023,Tablet,Chicago,4,0.04,2.6,Microsoft Surface Go,563.59
+120,1878,26/01/2023,Accessories,Seattle,2,0.31,2,Charger,70.32
+121,1052,14/09/2023,Smartphone,Houston,2,0.2,4.2,iPhone 15,916.23
+122,1791,08/01/2023,Smartwatch,Boston,3,0.17,2.4,Samsung Galaxy Watch 6,266.15
+123,1921,10/09/2023,Accessories,Chicago,3,0.1,1.4,Charger,69.68
+124,1216,30/10/2023,Tablet,Houston,5,0.22,3.3,Microsoft Surface Go,419.71
+125,1763,25/02/2023,Smartphone,Miami,4,0.11,3.3,OnePlus 12,803.55
+126,1187,09/06/2024,Smartphone,Miami,3,0.36,3.9,iPhone 15,975.2
+127,1379,18/04/2024,Smartwatch,Houston,1,0.09,2,Fitbit Sense,282.37
+128,1492,28/01/2023,Laptop,Seattle,4,0.35,2.8,Dell XPS,1371.37
+129,1040,19/03/2023,Tablet,Chicago,4,0.22,2.1,Lenovo Tab P11,483.02
+130,1156,04/08/2023,Smartwatch,Seattle,3,0.33,1.3,Samsung Galaxy Watch 6,208.93
+131,1014,21/01/2024,Tablet,Los Angeles,4,0.29,4.5,Samsung Tab S9,487.56
+132,1812,31/12/2023,Laptop,Denver,3,0.28,3.9,Asus ZenBook,1070.75
+133,1064,09/06/2024,Laptop,Los Angeles,2,0.13,2.2,MacBook Pro,1099.77
+134,1856,08/11/2023,Smartwatch,Miami,5,0.09,3.4,Amazfit GTR 4,277.23
+135,1838,07/01/2023,Laptop,Boston,2,0.08,1.8,Dell XPS,996.25
+136,1520,03/01/2023,Accessories,New York,3,0.34,4.6,Keyboard,67.86
+137,1343,29/12/2023,Smartphone,Denver,3,0.33,1.5,iPhone 15,873.96
+138,1128,22/05/2024,Smartwatch,Miami,2,0.18,1,Apple Watch 9,259.61
+139,1647,01/10/2023,Tablet,Seattle,1,0.05,3,Samsung Tab S9,417.93
+140,1471,20/05/2024,Accessories,Seattle,1,0.15,3.3,Wireless Mouse,56.1
+141,1062,15/01/2023,Smartwatch,Seattle,1,0.25,3.3,Samsung Galaxy Watch 6,208.97
+142,1138,11/07/2023,Laptop,Boston,3,0.18,1.2,MacBook Pro,1421.54
+143,1498,29/04/2024,Laptop,Los Angeles,4,0.31,2.3,MacBook Pro,1347.49
+144,1592,28/01/2023,Laptop,New York,3,0.4,3,Lenovo ThinkPad,1180.62
+145,1391,08/02/2023,Laptop,Seattle,4,0.08,1.9,Dell XPS,1067.33
+146,1674,30/09/2023,Tablet,San Francisco,2,0.18,4.5,Amazon Fire HD,586.69
+147,1418,19/08/2023,Accessories,Denver,5,0.17,1.3,Keyboard,56.27
+148,1288,27/03/2023,Smartphone,Chicago,4,0.12,2.9,iPhone 15,777.95
+149,1378,18/04/2024,Tablet,San Francisco,1,0.08,3.8,Microsoft Surface Go,512.63
+150,1772,06/05/2023,Tablet,New York,3,0.03,2,Samsung Tab S9,588.75
+151,1489,20/06/2024,Smartphone,Boston,2,0.35,3.5,Samsung Galaxy S24,721.38
+152,1230,25/05/2023,Smartphone,New York,1,0.17,4.3,OnePlus 12,805.72
+153,1040,08/06/2024,Laptop,Chicago,2,0.2,1.8,Lenovo ThinkPad,1410.45
+154,1027,31/07/2023,Tablet,Denver,5,0.37,4.7,Lenovo Tab P11,434.22
+155,1134,25/01/2023,Smartwatch,Chicago,3,0.31,3.2,Samsung Galaxy Watch 6,211.32
+156,1200,02/08/2024,Smartphone,Houston,3,0.05,2.2,iPhone 15,925.27
+157,1839,29/01/2024,Smartphone,Denver,5,0.23,2.7,Xiaomi 14,1030.26
+158,1779,08/03/2023,Accessories,New York,3,0.18,2.2,Charger,59.45
+159,1929,21/08/2023,Smartwatch,Seattle,4,0.32,3.9,Apple Watch 9,299.46
+160,1032,19/04/2023,Smartwatch,New York,2,0.29,4.2,Samsung Galaxy Watch 6,267.92
+161,1047,26/05/2023,Smartphone,New York,1,0.28,4.3,Xiaomi 14,746.67
+162,1502,21/04/2023,Laptop,Denver,5,0.14,4.9,Lenovo ThinkPad,1436.56
+163,1406,16/08/2023,Accessories,Houston,4,0.32,4.2,Wireless Mouse,57.79
+164,1573,21/04/2023,Smartwatch,New York,1,0.02,3.4,Garmin Venu 3,228.74
+165,1727,14/04/2024,Smartphone,San Francisco,1,0.06,2.4,Samsung Galaxy S24,920.84
+166,1804,03/02/2023,Smartwatch,Miami,5,0.13,3.2,Apple Watch 9,230.43
+167,1098,04/01/2024,Accessories,Phoenix,4,0.03,1.2,Charger,50.07
+168,1683,17/08/2024,Accessories,Phoenix,1,0.09,4,Keyboard,48.03
+169,1871,07/07/2024,Tablet,New York,1,0.33,2.8,Lenovo Tab P11,489.92
+170,1725,29/02/2024,Smartphone,San Francisco,4,0.38,1.1,Samsung Galaxy S24,1021.27
+171,1986,01/06/2024,Accessories,Seattle,3,0.12,1.3,Keyboard,61.74
+172,1546,09/10/2023,Tablet,Boston,1,0.11,2.5,Lenovo Tab P11,599.84
+173,1960,16/11/2023,Tablet,Boston,2,0.11,3.3,Lenovo Tab P11,457.37
+174,1738,18/03/2024,Smartwatch,Denver,4,0.11,2.9,Samsung Galaxy Watch 6,228.05
+175,1612,11/11/2023,Smartwatch,Phoenix,1,0.01,3.5,Fitbit Sense,215.97
+176,1942,12/01/2024,Tablet,New York,5,0.37,2.9,iPad Air,432.81
+177,1461,16/10/2023,Smartwatch,Boston,2,0.09,3.6,Fitbit Sense,228.52
+178,1642,12/03/2024,Accessories,New York,1,0.17,1.9,Headphones,67.03
+179,1768,04/10/2023,Laptop,Denver,2,0,1.5,MacBook Pro,1394.76
+180,1004,04/08/2024,Accessories,Phoenix,2,0.34,3.4,Wireless Mouse,71.4
+181,1217,17/05/2024,Tablet,Chicago,3,0.29,2.9,Amazon Fire HD,446.46
+182,1502,30/05/2024,Tablet,Miami,2,0.38,1.1,Amazon Fire HD,576.26
+183,1766,16/12/2023,Accessories,Miami,3,0.31,2.5,Charger,55.88
+184,1397,21/03/2024,Smartwatch,Boston,4,0.13,1.4,Fitbit Sense,211.28
+185,1870,16/12/2023,Smartwatch,Miami,3,0.1,3.1,Fitbit Sense,287
+186,1794,17/05/2023,Tablet,Chicago,5,0.28,2.6,iPad Air,527.22
+187,1392,31/08/2023,Smartphone,New York,1,0.15,3.5,OnePlus 12,779.3
+188,1206,26/06/2024,Smartwatch,Denver,4,0.23,4.2,Amazfit GTR 4,242.98
+189,1014,09/02/2023,Accessories,Chicago,4,0,2.2,Wireless Mouse,54.89
+190,1857,17/08/2023,Smartwatch,Denver,5,0.02,4.8,Fitbit Sense,273.68
+191,1553,01/07/2024,Accessories,Denver,3,0.21,3.1,Webcam,58.88
+192,1891,11/08/2023,Tablet,Phoenix,1,0.23,3.5,Microsoft Surface Go,597.86
+193,1460,06/01/2023,Smartwatch,New York,3,0.3,3.7,Samsung Galaxy Watch 6,205.47
+194,1690,18/11/2023,Accessories,San Francisco,2,0.05,3.7,Webcam,56.52
+195,1574,12/04/2024,Tablet,Miami,3,0.21,3,Microsoft Surface Go,496.38
+196,1863,16/03/2023,Smartphone,San Francisco,4,0.08,2.7,iPhone 15,901.13
+197,1742,04/01/2023,Accessories,Phoenix,1,0.04,1.2,Keyboard,55.58
+198,1240,28/04/2023,Smartphone,Denver,3,0.16,1.1,Xiaomi 14,982.53
+199,1563,18/05/2024,Smartphone,Boston,1,0.07,2.4,Xiaomi 14,1034.91
+200,1095,27/07/2024,Laptop,Miami,1,0.09,2.3,Lenovo ThinkPad,1410.59
+201,1899,16/03/2024,Smartwatch,Miami,2,0.13,2.6,Garmin Venu 3,280.51
+202,1733,13/07/2023,Accessories,New York,2,0.1,1.6,Headphones,68.41
+203,1484,27/01/2024,Smartphone,Houston,4,0.04,4,Samsung Galaxy S24,918.2
+204,1406,26/01/2023,Laptop,Los Angeles,5,0.04,4.4,Asus ZenBook,1356.43
+205,1230,10/03/2024,Tablet,Los Angeles,1,0.08,4.8,Lenovo Tab P11,460.7
+206,1748,22/06/2023,Accessories,Los Angeles,5,0.02,3,Webcam,57.56
+207,1654,27/10/2023,Smartphone,Houston,4,0.25,3.8,Samsung Galaxy S24,834.09
+208,1170,22/11/2023,Smartwatch,New York,1,0.11,4.4,Apple Watch 9,246.74
+209,1540,14/02/2024,Laptop,Houston,1,0.11,2.7,Lenovo ThinkPad,1097.08
+210,1035,28/04/2023,Smartphone,Los Angeles,5,0.13,2.2,Samsung Galaxy S24,1066.18
+211,1524,13/08/2023,Smartwatch,Phoenix,3,0.27,4.7,Apple Watch 9,231.28
+212,1159,15/06/2024,Smartphone,Chicago,2,0.35,3.1,Google Pixel 8,755.3
+213,1838,23/04/2023,Accessories,Denver,3,0.3,3,Keyboard,60.64
+214,1698,20/05/2023,Accessories,Houston,5,0.29,1.7,Keyboard,49.37
+215,1242,12/07/2024,Accessories,New York,2,0.19,1.4,Headphones,50.65
+216,1085,01/01/2023,Laptop,New York,3,0.28,4.4,MacBook Pro,1065.31
+217,1795,31/03/2023,Accessories,San Francisco,2,0.22,3.5,Charger,59.14
+218,1577,16/11/2023,Smartwatch,Chicago,1,0.09,2.3,Fitbit Sense,243.33
+219,1681,03/07/2024,Smartphone,Boston,3,0.08,1.8,Samsung Galaxy S24,1007.89
+220,1556,19/05/2023,Tablet,Miami,2,0.12,3.2,iPad Air,547.89
+221,1573,25/05/2024,Smartwatch,Los Angeles,2,0.36,3.3,Apple Watch 9,242.63
+222,1952,16/09/2023,Smartwatch,Boston,2,0.22,1.8,Amazfit GTR 4,233.37
+223,1645,10/01/2023,Accessories,San Francisco,3,0.29,4.4,Headphones,55.6
+224,1795,18/09/2023,Laptop,Los Angeles,4,0.14,1.3,MacBook Pro,1331.52
+225,1027,21/06/2023,Smartphone,Chicago,3,0.16,2.4,Samsung Galaxy S24,738.75
+226,1619,13/01/2023,Laptop,San Francisco,5,0.05,3.7,Dell XPS,966.15
+227,1555,17/06/2023,Smartphone,Los Angeles,3,0.07,2.1,Xiaomi 14,1006.4
+228,1339,18/08/2024,Smartphone,Chicago,2,0.33,4.3,iPhone 15,891.77
+229,1797,17/11/2023,Laptop,Seattle,1,0.23,4,Dell XPS,1022.82
+230,1957,15/11/2023,Smartwatch,Boston,3,0.14,4.2,Amazfit GTR 4,223.56
+231,1330,25/11/2023,Smartphone,Boston,3,0.32,1.5,Google Pixel 8,1055.7
+232,1639,03/07/2024,Laptop,Miami,2,0.1,1.6,MacBook Pro,1372.56
+233,1505,23/02/2024,Smartphone,Chicago,1,0.39,2.1,Google Pixel 8,975.52
+234,1347,05/04/2023,Tablet,Houston,1,0.14,3.1,Amazon Fire HD,496.45
+235,1472,03/08/2024,Smartwatch,Seattle,5,0.13,4,Garmin Venu 3,252.03
+236,1230,14/11/2023,Accessories,Phoenix,3,0.12,4.3,Webcam,71.41
+237,1189,24/08/2023,Smartphone,Los Angeles,1,0.05,3.8,Xiaomi 14,1067.68
+238,1224,30/11/2023,Tablet,Seattle,1,0.04,4.7,iPad Air,443.05
+239,1384,11/01/2024,Accessories,Chicago,4,0.26,4,Headphones,67.47
+240,1376,03/04/2024,Accessories,Denver,4,0.35,2.2,Keyboard,52.73
+241,1282,17/05/2023,Smartphone,Los Angeles,1,0.32,2.1,OnePlus 12,796.87
+242,1957,10/08/2024,Laptop,New York,5,0.06,3.8,Lenovo ThinkPad,1284.52
+243,1632,30/06/2024,Smartphone,Boston,1,0.22,1.8,OnePlus 12,865.8
+244,1627,27/05/2024,Tablet,Chicago,2,0.04,1.4,Amazon Fire HD,586.31
+245,1972,23/10/2023,Accessories,New York,3,0.02,3.1,Keyboard,50.14
+246,1744,16/11/2023,Smartphone,Miami,5,0.26,4.3,Xiaomi 14,904.15
+247,1258,25/07/2024,Laptop,San Francisco,2,0.21,1.4,Dell XPS,1400.89
+248,1358,15/12/2023,Smartphone,Phoenix,5,0.03,4.2,Xiaomi 14,1045.48
+249,1709,17/08/2023,Smartwatch,Phoenix,2,0.01,4.2,Fitbit Sense,215.65
+250,1455,27/09/2023,Laptop,New York,3,0.4,2.9,Asus ZenBook,1135.99
+251,1410,18/10/2023,Tablet,Boston,3,0.01,1.2,Lenovo Tab P11,523.82
+252,1648,14/06/2023,Accessories,Miami,4,0.18,1.7,Headphones,51.83
+253,1317,05/01/2023,Smartphone,Denver,2,0.2,3.8,iPhone 15,1068.49
+254,1676,14/01/2024,Laptop,Boston,4,0.05,3.8,MacBook Pro,1399.08
+255,1224,19/03/2023,Smartwatch,Seattle,2,0.07,4.6,Apple Watch 9,216.7
+256,1818,14/02/2024,Laptop,Phoenix,4,0.14,3.3,Asus ZenBook,1018.15
+257,1233,27/07/2024,Smartwatch,Seattle,3,0.3,1.5,Fitbit Sense,208.54
+258,1683,12/05/2023,Tablet,Los Angeles,5,0.2,1.5,Amazon Fire HD,581.89
+259,1663,11/02/2023,Accessories,Houston,4,0.26,3.9,Webcam,52.65
+260,1974,30/03/2023,Tablet,Chicago,2,0.39,1.7,Lenovo Tab P11,483.26
+261,1826,06/02/2024,Smartphone,Miami,2,0.31,2.3,iPhone 15,881.59
+262,1373,23/10/2023,Laptop,Boston,3,0.17,2.9,MacBook Pro,1247.53
+263,1671,22/10/2023,Smartwatch,Phoenix,2,0.18,1.1,Apple Watch 9,207.17
+264,1607,09/06/2024,Smartwatch,Seattle,1,0.25,2,Fitbit Sense,222.68
+265,1471,26/02/2024,Laptop,San Francisco,5,0.27,2.6,Lenovo ThinkPad,1407.12
+266,1232,23/01/2023,Laptop,Los Angeles,4,0.2,2.1,MacBook Pro,1396.04
+267,1691,28/07/2024,Smartphone,Chicago,5,0.26,1.5,Xiaomi 14,1001.26
+268,1112,23/05/2023,Tablet,Chicago,3,0.01,3.9,Microsoft Surface Go,403.88
+269,1829,25/05/2023,Smartwatch,Boston,4,0.17,4.3,Samsung Galaxy Watch 6,232.7
+270,1496,13/08/2023,Smartphone,Miami,4,0.11,2,Xiaomi 14,946.07
+271,1441,17/05/2024,Tablet,Denver,1,0.05,4.1,Amazon Fire HD,455.04
+272,1563,14/04/2023,Smartphone,San Francisco,3,0.04,2.5,Xiaomi 14,1047.45
+273,1267,08/02/2023,Smartwatch,Boston,2,0.24,3,Amazfit GTR 4,263.39
+274,1509,17/07/2023,Laptop,Seattle,1,0.21,4.4,Asus ZenBook,994.52
+275,1806,01/08/2024,Laptop,Houston,1,0.1,4,HP Spectre,1396.32
+276,1385,26/01/2024,Tablet,New York,5,0.19,4.2,Microsoft Surface Go,591.55
+277,1386,28/06/2023,Accessories,Denver,5,0.2,1.5,Webcam,49.87
+278,1112,07/07/2024,Tablet,Miami,5,0.08,1.3,Samsung Tab S9,506.47
+279,1612,23/03/2024,Accessories,Los Angeles,1,0.26,4.6,Wireless Mouse,55.28
+280,1624,14/05/2024,Smartphone,Denver,2,0.31,2.6,Samsung Galaxy S24,861.42
+281,1951,15/01/2023,Smartphone,Phoenix,4,0.32,2.2,iPhone 15,784.67
+282,1080,16/10/2023,Smartwatch,Miami,5,0.24,3.9,Samsung Galaxy Watch 6,257.81
+283,1698,22/04/2024,Accessories,Houston,2,0.2,4.3,Wireless Mouse,70.99
+284,1112,19/08/2023,Smartwatch,Phoenix,3,0.02,4.4,Apple Watch 9,250.31
+285,1001,24/02/2024,Laptop,Denver,5,0.12,2.3,Lenovo ThinkPad,999.8
+286,1641,06/06/2023,Accessories,New York,4,0.04,4.4,Wireless Mouse,62.88
+287,1219,03/07/2024,Tablet,New York,3,0.39,1.2,iPad Air,468.04
+288,1565,16/03/2024,Laptop,Houston,3,0.05,1.2,Lenovo ThinkPad,1370.84
+289,1854,07/04/2023,Laptop,Chicago,4,0.06,3.5,Asus ZenBook,1168.65
+290,1996,15/02/2024,Tablet,San Francisco,5,0.36,1.3,Microsoft Surface Go,438.57
+291,1735,16/10/2023,Laptop,Los Angeles,1,0.38,2.3,Lenovo ThinkPad,1051.73
+292,1224,11/09/2023,Accessories,Chicago,4,0.31,3.7,Webcam,66.45
+293,1384,15/07/2023,Smartwatch,New York,4,0,2.3,Apple Watch 9,226.56
+294,1402,20/08/2024,Laptop,New York,4,0,1.7,Dell XPS,1328.27
+295,1637,05/06/2024,Accessories,Seattle,3,0.15,2.1,Headphones,52.94
+296,1129,31/05/2024,Smartphone,Phoenix,2,0.06,2.8,Google Pixel 8,835.81
+297,1052,28/04/2023,Accessories,Denver,1,0.01,2.9,Webcam,59.17
+298,1683,08/06/2023,Smartwatch,Los Angeles,5,0.19,4.1,Amazfit GTR 4,294.32
+299,1729,16/08/2023,Accessories,Houston,5,0.38,4,Keyboard,70.36
+300,1671,04/08/2023,Tablet,Denver,2,0.13,2.8,Microsoft Surface Go,441.37
+301,1709,15/01/2023,Smartwatch,Seattle,4,0.26,4.4,Apple Watch 9,235.82
+302,1415,06/06/2023,Smartphone,New York,1,0.26,1.5,Google Pixel 8,773.78
+303,1246,18/09/2023,Tablet,Houston,5,0.1,2,Amazon Fire HD,502
+304,1835,06/06/2023,Accessories,New York,5,0.26,4.3,Charger,59.05
+305,1438,16/02/2023,Smartwatch,Los Angeles,4,0.08,2.5,Garmin Venu 3,290.08
+306,1202,20/11/2023,Smartphone,Phoenix,2,0.05,4.9,Xiaomi 14,1054.8
+307,1183,10/05/2023,Tablet,Denver,1,0.28,2.9,iPad Air,476.71
+308,1122,15/02/2024,Smartphone,Denver,2,0.05,4.2,Samsung Galaxy S24,897.03
+309,1400,05/04/2023,Accessories,Chicago,2,0.4,2.6,Webcam,69.51
+310,1766,19/10/2023,Smartphone,Houston,1,0.07,2.7,OnePlus 12,1010.41
+311,1293,10/10/2023,Laptop,San Francisco,1,0.24,2.5,MacBook Pro,961.76
+312,1279,10/03/2023,Tablet,Seattle,5,0.16,3.9,Amazon Fire HD,464.01
+313,1836,11/01/2023,Smartphone,San Francisco,5,0.05,3.2,OnePlus 12,871.84
+314,1883,11/09/2023,Accessories,Chicago,1,0.01,4.8,Charger,53.51
+315,1609,03/07/2024,Accessories,Los Angeles,3,0.25,2,Charger,52.79
+316,1197,14/05/2023,Smartphone,Seattle,5,0.32,1.4,Samsung Galaxy S24,733.6
+317,1981,23/01/2023,Accessories,Phoenix,3,0.34,2.6,Wireless Mouse,63.44
+318,1906,12/12/2023,Smartwatch,San Francisco,1,0.19,3.5,Garmin Venu 3,226.25
+319,1510,29/10/2023,Smartwatch,Phoenix,5,0.31,4.4,Apple Watch 9,205.23
+320,1751,29/12/2023,Smartwatch,San Francisco,2,0.27,2.4,Samsung Galaxy Watch 6,223.1
+321,1143,31/01/2024,Laptop,Phoenix,1,0.29,3.6,MacBook Pro,1344.92
+322,1608,06/08/2023,Smartphone,San Francisco,4,0.2,2.4,Xiaomi 14,1026.54
+323,1200,21/05/2023,Laptop,Phoenix,3,0.25,3.5,HP Spectre,1191.87
+324,1123,29/07/2023,Accessories,Chicago,1,0.32,4.5,Headphones,57.99
+325,1186,04/04/2024,Laptop,Miami,1,0.16,1.9,MacBook Pro,1429.37
+326,1325,22/12/2023,Accessories,Seattle,5,0.32,2.6,Webcam,52.81
+327,1463,20/11/2023,Accessories,Houston,5,0.24,5,Wireless Mouse,53.17
+328,1348,13/05/2023,Tablet,Los Angeles,5,0.07,4.5,Microsoft Surface Go,458.37
+329,1770,07/05/2023,Smartwatch,Boston,4,0.01,3.3,Apple Watch 9,217.28
+330,1659,16/04/2023,Accessories,New York,5,0.15,3.1,Keyboard,57.1
+331,1763,13/01/2024,Tablet,Houston,1,0.22,2.1,Samsung Tab S9,582.17
+332,1954,20/02/2023,Smartwatch,New York,5,0.34,3.1,Apple Watch 9,261.53
+333,1931,29/01/2023,Accessories,Seattle,2,0.05,4.4,Keyboard,57.89
+334,1402,06/04/2024,Accessories,Houston,5,0.32,3.7,Webcam,70.43
+335,1345,23/10/2023,Laptop,Phoenix,4,0.35,2.2,MacBook Pro,983.26
+336,1962,24/10/2023,Laptop,Phoenix,2,0.06,1.8,Asus ZenBook,1060.93
+337,1510,11/02/2024,Smartwatch,Boston,1,0.34,2.1,Garmin Venu 3,256.59
+338,1146,09/02/2024,Accessories,New York,1,0.4,1.7,Headphones,62.77
+339,1147,12/12/2023,Smartphone,Los Angeles,3,0.29,1.4,Samsung Galaxy S24,734.24
+340,1863,24/02/2024,Laptop,Seattle,2,0.31,2.7,MacBook Pro,1153.46
+341,1710,01/07/2023,Smartwatch,Phoenix,3,0.4,1.5,Amazfit GTR 4,264.92
+342,1819,01/01/2023,Accessories,Miami,2,0.24,1.7,Charger,64.75
+343,1488,20/07/2024,Accessories,Chicago,2,0.12,3.2,Wireless Mouse,63.32
+344,1928,06/01/2024,Smartphone,Chicago,4,0.34,1.7,iPhone 15,835.4
+345,1935,06/03/2024,Smartwatch,San Francisco,3,0.25,1.3,Apple Watch 9,209.35
+346,1639,05/11/2023,Accessories,Los Angeles,4,0.23,2.3,Charger,58.25
+347,1550,17/05/2023,Laptop,Chicago,2,0.1,1.9,Dell XPS,1021.8
+348,1337,21/07/2023,Smartphone,San Francisco,1,0.3,3.1,iPhone 15,1061.14
+349,1871,11/03/2024,Smartwatch,New York,2,0.03,1.4,Fitbit Sense,247.52
+350,1640,09/11/2023,Smartphone,Phoenix,4,0.37,4,iPhone 15,834.21
+351,1778,27/04/2023,Laptop,Phoenix,3,0.13,4.6,MacBook Pro,1327.83
+352,1987,28/07/2024,Smartwatch,Miami,3,0.05,4,Amazfit GTR 4,249.79
+353,1952,01/09/2023,Smartphone,Houston,4,0.18,3.1,OnePlus 12,831.61
+354,1472,20/06/2024,Tablet,Chicago,3,0.02,4.4,Lenovo Tab P11,562.39
+355,1945,16/03/2023,Laptop,New York,5,0.27,3.8,Asus ZenBook,1376.23
+356,1150,21/01/2024,Laptop,Denver,1,0.36,1,Asus ZenBook,1283.04
+357,1414,29/07/2023,Laptop,Chicago,1,0.33,2.6,MacBook Pro,982.54
+358,1989,19/04/2024,Tablet,Los Angeles,1,0.05,4.4,iPad Air,513.26
+359,1297,22/02/2024,Tablet,Houston,3,0.05,2.4,Samsung Tab S9,552.66
+360,1610,13/12/2023,Accessories,Chicago,3,0.33,1.1,Wireless Mouse,51.28
+361,1262,12/06/2024,Smartphone,New York,2,0.37,4,iPhone 15,802.32
+362,1763,28/06/2023,Accessories,Chicago,2,0.18,4.2,Charger,69.18
+363,1143,01/07/2023,Smartphone,Los Angeles,1,0.2,1.6,iPhone 15,727.24
+364,1345,25/01/2023,Tablet,Denver,5,0.13,3.1,Lenovo Tab P11,550.55
+365,1623,29/06/2023,Tablet,Seattle,2,0.36,1.8,Lenovo Tab P11,494.75
+366,1571,15/05/2024,Accessories,Boston,2,0.26,3.9,Headphones,58.72
+367,1880,10/06/2023,Smartwatch,Denver,3,0.12,2.1,Amazfit GTR 4,200.71
+368,1001,26/06/2023,Accessories,San Francisco,5,0.12,2.3,Keyboard,67.67
+369,1896,12/10/2023,Smartphone,Chicago,1,0.36,4.4,OnePlus 12,849.54
+370,1303,04/03/2023,Accessories,Phoenix,2,0.01,2.9,Wireless Mouse,60.98
+371,1253,05/06/2023,Laptop,Miami,5,0.13,3.7,HP Spectre,1285.1
+372,1651,13/04/2024,Smartphone,Phoenix,5,0.22,2.6,Samsung Galaxy S24,972.95
+373,1452,18/02/2023,Smartphone,Denver,1,0.06,2.2,Samsung Galaxy S24,1064.15
+374,1036,25/03/2023,Smartwatch,Phoenix,5,0.04,3.5,Amazfit GTR 4,253.13
+375,1159,27/12/2023,Tablet,New York,5,0.33,1.6,Lenovo Tab P11,479.94
+376,1008,28/05/2023,Smartphone,Phoenix,5,0.36,2.5,Google Pixel 8,1063.33
+377,1232,08/12/2023,Tablet,Houston,2,0.33,1.8,Samsung Tab S9,528.42
+378,1098,20/04/2024,Accessories,Seattle,1,0.36,3.8,Charger,55.16
+379,1658,04/03/2023,Laptop,Chicago,5,0.22,4.8,Asus ZenBook,1020.7
+380,1815,26/12/2023,Smartwatch,Phoenix,5,0.32,5,Apple Watch 9,284.26
+381,1207,14/07/2024,Tablet,Los Angeles,2,0.15,2.8,Lenovo Tab P11,472.44
+382,1130,23/11/2023,Smartphone,Seattle,1,0.27,2,Samsung Galaxy S24,957.77
+383,1403,21/05/2023,Tablet,Seattle,3,0.4,2.8,Amazon Fire HD,494.16
+384,1151,03/08/2023,Smartphone,Phoenix,2,0.09,4.4,Google Pixel 8,791.61
+385,1053,10/03/2024,Tablet,Seattle,1,0.16,1.8,iPad Air,520.34
+386,1119,14/11/2023,Smartphone,Miami,5,0.19,4.8,Xiaomi 14,741.85
+387,1672,01/02/2023,Accessories,Phoenix,1,0.06,2.4,Keyboard,57.92
+388,1919,12/10/2023,Smartphone,New York,1,0.03,4.9,Google Pixel 8,916.78
+389,1627,01/11/2023,Smartphone,Denver,1,0.33,4.4,OnePlus 12,876.98
+390,1586,04/03/2024,Laptop,Houston,3,0.39,4.2,Dell XPS,1319.36
+391,1624,21/04/2024,Smartphone,Boston,1,0.16,2.3,iPhone 15,1018.05
+392,1967,13/10/2023,Laptop,San Francisco,3,0.04,1,Lenovo ThinkPad,1330.2
+393,1419,24/05/2023,Smartwatch,Seattle,5,0.03,2.5,Garmin Venu 3,203.88
+394,1421,28/02/2024,Laptop,New York,3,0.36,2.2,Dell XPS,1053.18
+395,1103,19/01/2023,Accessories,Chicago,5,0.19,1.1,Keyboard,60.88
+396,1851,18/01/2023,Laptop,Chicago,5,0.13,3,Dell XPS,1408.71
+397,1253,12/08/2024,Smartwatch,San Francisco,3,0.19,2.6,Garmin Venu 3,283.5
+398,1226,06/01/2024,Accessories,Houston,2,0.13,3.5,Charger,68.22
+399,1111,24/06/2023,Tablet,Seattle,4,0.2,3.5,Microsoft Surface Go,460.64
+400,1509,13/07/2023,Tablet,Miami,1,0.34,1.5,Lenovo Tab P11,485.89
+401,1472,16/05/2024,Laptop,San Francisco,4,0.24,4.9,HP Spectre,1185.94
+402,1098,23/04/2023,Laptop,Houston,1,0.28,1.7,Dell XPS,1035.54
+403,1152,24/04/2023,Smartwatch,Seattle,1,0.15,2.8,Apple Watch 9,203.11
+404,1860,10/08/2023,Smartwatch,New York,5,0.3,3,Amazfit GTR 4,294.69
+405,1913,21/09/2023,Smartphone,Denver,1,0.27,4.3,Xiaomi 14,806.66
+406,1895,24/02/2023,Smartwatch,Miami,1,0.05,1.4,Samsung Galaxy Watch 6,223.99
+407,1877,02/04/2024,Smartphone,Boston,3,0.23,2.7,Xiaomi 14,750.02
+408,1337,11/06/2023,Accessories,Chicago,4,0.1,3.5,Keyboard,70.28
+409,1705,15/01/2024,Laptop,Los Angeles,3,0.32,1.9,Dell XPS,1238.27
+410,1821,28/03/2023,Accessories,New York,1,0.17,3.5,Keyboard,64.01
+411,1162,24/02/2023,Smartwatch,Chicago,5,0.4,4.7,Samsung Galaxy Watch 6,291.16
+412,1719,20/04/2024,Accessories,Phoenix,3,0.04,5,Headphones,56.29
+413,1956,27/06/2023,Accessories,Los Angeles,3,0.31,1.1,Charger,62.92
+414,1680,26/01/2024,Accessories,Chicago,2,0.27,1.9,Keyboard,48.93
+415,1995,15/12/2023,Smartwatch,Houston,1,0.31,2.2,Apple Watch 9,218.68
+416,1160,08/01/2023,Accessories,Miami,5,0.12,2.6,Webcam,67.95
+417,1579,09/11/2023,Smartphone,Chicago,3,0.2,2,Samsung Galaxy S24,996.04
+418,1800,18/03/2024,Smartwatch,Boston,3,0.32,1.8,Amazfit GTR 4,235.06
+419,1397,24/11/2023,Accessories,Denver,5,0.09,4.8,Headphones,57.04
+420,1276,23/02/2023,Smartwatch,Houston,1,0.09,4.7,Apple Watch 9,253.36
+421,1815,27/08/2023,Tablet,New York,2,0.22,1.2,Lenovo Tab P11,400.05
+422,1915,17/08/2023,Smartphone,New York,3,0.21,2.4,OnePlus 12,806.85
+423,1503,01/08/2024,Accessories,New York,2,0.11,2.6,Keyboard,53
+424,1895,20/02/2023,Tablet,New York,4,0.12,2,Samsung Tab S9,450.1
+425,1391,21/09/2023,Tablet,Denver,1,0.11,3.5,Microsoft Surface Go,561.18
+426,1134,22/02/2024,Smartwatch,Chicago,4,0.31,3.6,Samsung Galaxy Watch 6,227.97
+427,1194,06/04/2023,Tablet,Seattle,4,0.26,4.4,iPad Air,438.3
+428,1400,29/03/2023,Smartphone,Chicago,4,0.33,4,OnePlus 12,901.53
+429,1639,19/03/2023,Smartphone,Phoenix,1,0.39,3.2,Google Pixel 8,1031.63
+430,1032,15/10/2023,Laptop,Miami,1,0.19,3.6,HP Spectre,1075.85
+431,1687,30/04/2023,Smartphone,Los Angeles,5,0.03,2.1,Samsung Galaxy S24,748.27
+432,1459,05/05/2024,Tablet,Seattle,2,0.02,3.4,Lenovo Tab P11,471.28
+433,1954,27/03/2024,Smartphone,Seattle,2,0.12,3,Xiaomi 14,989.15
+434,1882,14/05/2024,Smartwatch,Chicago,5,0.37,1.5,Garmin Venu 3,255.07
+435,1469,14/06/2023,Laptop,Seattle,5,0.21,2,Lenovo ThinkPad,1352.06
+436,1374,01/07/2023,Tablet,San Francisco,4,0.11,2.2,Lenovo Tab P11,591.92
+437,1021,13/04/2024,Laptop,San Francisco,5,0.16,4.7,Lenovo ThinkPad,1340.48
+438,1749,07/01/2023,Tablet,Phoenix,3,0.24,1.9,iPad Air,520.76
+439,1669,26/11/2023,Smartwatch,Los Angeles,2,0.26,2.2,Garmin Venu 3,249.33
+440,1037,31/05/2023,Laptop,Boston,5,0.06,2.5,Lenovo ThinkPad,979.23
+441,1229,26/03/2023,Accessories,Denver,3,0.39,3.7,Webcam,71.62
+442,1364,27/05/2023,Tablet,Chicago,3,0.22,1.5,Lenovo Tab P11,476.7
+443,1562,16/01/2024,Accessories,Denver,3,0.05,4.8,Charger,51.65
+444,1437,01/07/2024,Laptop,Boston,3,0.36,4.5,Asus ZenBook,1280.02
+445,1775,12/10/2023,Accessories,Chicago,4,0.03,3.3,Charger,54.82
+446,1282,23/03/2023,Accessories,Chicago,3,0.36,3.7,Keyboard,62.06
+447,1026,28/05/2024,Laptop,Los Angeles,4,0.4,1.1,Lenovo ThinkPad,1241.65
+448,1225,06/06/2024,Smartwatch,Denver,4,0.28,2.4,Samsung Galaxy Watch 6,244.57
+449,1276,21/01/2024,Accessories,San Francisco,3,0.31,4.2,Webcam,68.07
+450,1797,15/04/2024,Accessories,New York,2,0.13,1.3,Keyboard,54.36
+451,1608,29/04/2023,Smartwatch,Denver,3,0.38,2.1,Garmin Venu 3,244.86
+452,1283,31/01/2024,Accessories,Miami,3,0.21,3.3,Webcam,60.9
+453,1878,15/06/2024,Accessories,Miami,3,0.29,2,Webcam,63.93
+454,1959,18/09/2023,Accessories,Chicago,2,0.37,4.7,Keyboard,66.82
+455,1480,13/09/2023,Smartphone,New York,1,0.39,1.5,Google Pixel 8,862.13
+456,1452,14/08/2023,Smartwatch,Houston,1,0.33,4.2,Samsung Galaxy Watch 6,264.6
+457,1828,22/02/2023,Accessories,Boston,4,0.12,3,Headphones,51.61
+458,1815,14/05/2024,Smartwatch,Phoenix,4,0.39,4,Fitbit Sense,293.26
+459,1658,20/05/2024,Tablet,New York,2,0.25,2.2,Amazon Fire HD,476.61
+460,1515,30/12/2023,Tablet,Phoenix,5,0.37,3.1,Samsung Tab S9,545.9
+461,1546,07/10/2023,Accessories,Denver,1,0.27,4.4,Headphones,48.49
+462,1191,15/08/2024,Smartwatch,Denver,4,0.12,2.9,Amazfit GTR 4,220.52
+463,1048,07/06/2023,Smartwatch,Phoenix,1,0.15,2.4,Fitbit Sense,248.71
+464,1511,28/02/2023,Smartwatch,Boston,2,0.22,3.1,Amazfit GTR 4,287.83
+465,1016,08/05/2023,Smartphone,New York,2,0.32,3.9,Samsung Galaxy S24,909.81
+466,1171,25/04/2023,Tablet,Houston,5,0.13,2.8,Samsung Tab S9,585.97
+467,1219,28/07/2023,Smartwatch,Chicago,5,0.23,4.8,Samsung Galaxy Watch 6,248.38
+468,1157,09/06/2024,Smartwatch,Los Angeles,2,0.14,2.2,Fitbit Sense,249.04
+469,1476,04/06/2024,Smartphone,Denver,4,0.33,2.9,iPhone 15,763.11
+470,1045,05/07/2024,Smartphone,Miami,1,0.19,4,Google Pixel 8,1008.96
+471,1372,25/08/2023,Smartwatch,Boston,3,0.03,3.8,Fitbit Sense,224.7
+472,1517,08/10/2023,Laptop,Los Angeles,5,0.07,4.5,HP Spectre,1391.81
+473,1098,25/12/2023,Smartwatch,Houston,3,0.02,5,Garmin Venu 3,291.08
+474,1891,20/07/2023,Smartwatch,Seattle,4,0.2,2.7,Fitbit Sense,294.33
+475,1744,05/10/2023,Smartphone,Chicago,5,0.04,1.4,Xiaomi 14,907.28
+476,1036,23/08/2023,Smartphone,Denver,3,0.05,1.1,OnePlus 12,963.75
+477,1279,08/05/2024,Smartwatch,Chicago,4,0.38,3.9,Fitbit Sense,277.85
+478,1348,04/01/2023,Smartwatch,Los Angeles,1,0.35,4.5,Apple Watch 9,213.1
+479,1496,17/03/2024,Smartwatch,Chicago,4,0.18,1.9,Amazfit GTR 4,260.1
+480,1301,29/01/2023,Smartphone,Seattle,5,0.39,1.6,Samsung Galaxy S24,732.35
+481,1180,19/04/2023,Smartwatch,Los Angeles,2,0,1.2,Fitbit Sense,249.76
+482,1606,16/03/2023,Smartwatch,Denver,1,0.25,4.3,Fitbit Sense,215.48
+483,1098,26/05/2023,Accessories,New York,3,0.25,2.2,Charger,52.39
+484,1699,08/05/2023,Laptop,Miami,5,0.18,2.6,HP Spectre,1135.22
+485,1992,11/02/2023,Tablet,Los Angeles,2,0.16,3,Amazon Fire HD,486.49
+486,1115,22/12/2023,Laptop,San Francisco,4,0.18,4.4,HP Spectre,1259.12
+487,1190,10/02/2023,Accessories,Seattle,2,0.17,3.6,Keyboard,49.79
+488,1252,03/02/2023,Tablet,Los Angeles,5,0.29,3.5,Microsoft Surface Go,500.74
+489,1980,17/01/2023,Smartwatch,Los Angeles,5,0.05,1.7,Amazfit GTR 4,218.26
+490,1927,02/06/2023,Accessories,San Francisco,2,0.08,3.1,Webcam,61.78
+491,1982,13/01/2024,Smartwatch,Denver,4,0.07,3.9,Garmin Venu 3,263.74
+492,1160,10/08/2024,Smartphone,Los Angeles,2,0.1,4.9,iPhone 15,920.42
+493,1255,21/08/2024,Accessories,Miami,5,0.21,1.8,Wireless Mouse,65.72
+494,1322,08/12/2023,Smartphone,Chicago,5,0.04,1,Google Pixel 8,840.82
+495,1127,27/01/2023,Accessories,Denver,3,0.35,1.3,Headphones,66.36
+496,1017,14/10/2023,Accessories,Miami,3,0.12,2.5,Charger,58.39
+497,1792,17/06/2023,Smartphone,Denver,1,0.07,4.3,Xiaomi 14,894.31
+498,1734,25/09/2023,Tablet,Miami,5,0.27,1,Samsung Tab S9,529.62
+499,1565,30/03/2024,Laptop,Seattle,3,0.02,2.8,MacBook Pro,968.81
+500,1569,05/02/2024,Smartwatch,Miami,2,0.25,2.3,Apple Watch 9,265.4
+501,1322,20/04/2024,Accessories,Phoenix,4,0.28,1.2,Headphones,62.85
+502,1871,11/07/2024,Smartwatch,Miami,2,0.09,2.8,Apple Watch 9,230.98
+503,1685,29/07/2024,Smartphone,New York,4,0.02,2,iPhone 15,750.89
+504,1791,10/05/2023,Smartwatch,New York,3,0.15,2.4,Fitbit Sense,209.09
+505,1625,29/12/2023,Smartphone,Boston,1,0.04,3.8,Samsung Galaxy S24,1052.36
+506,1287,19/10/2023,Smartwatch,Phoenix,2,0.05,3.1,Fitbit Sense,268.93
+507,1942,06/01/2024,Laptop,Phoenix,2,0.1,1.5,HP Spectre,1021.01
+508,1853,29/01/2023,Laptop,Chicago,2,0.12,4.8,HP Spectre,1131.23
+509,1662,29/05/2023,Laptop,Phoenix,4,0.21,3.5,HP Spectre,1244.39
+510,1961,23/10/2023,Laptop,Chicago,3,0.27,4.1,Asus ZenBook,1361.07
+511,1638,11/01/2023,Laptop,Boston,2,0.24,1.3,MacBook Pro,980.96
+512,1154,26/05/2024,Laptop,Boston,2,0.06,1.2,MacBook Pro,1073.58
+513,1489,23/04/2023,Smartphone,Seattle,1,0.07,1.1,Xiaomi 14,1040.31
+514,1385,06/07/2023,Accessories,New York,1,0.35,1.8,Wireless Mouse,48.22
+515,1985,15/08/2023,Smartwatch,Miami,3,0.22,2.7,Garmin Venu 3,220.14
+516,1784,06/11/2023,Laptop,Miami,3,0.35,4.7,HP Spectre,1420.33
+517,1103,08/04/2023,Smartphone,San Francisco,5,0.15,2.8,iPhone 15,940.82
+518,1928,24/02/2023,Smartphone,San Francisco,1,0.25,2.2,Google Pixel 8,814.2
+519,1392,10/02/2024,Smartphone,Houston,5,0.21,3.2,Google Pixel 8,744.12
+520,1810,10/03/2023,Accessories,Denver,4,0.13,1.4,Keyboard,48.68
+521,1245,08/11/2023,Smartwatch,Seattle,5,0.19,3.4,Amazfit GTR 4,224.47
+522,1175,16/10/2023,Accessories,Houston,2,0.2,3.3,Keyboard,69.16
+523,1038,01/07/2024,Tablet,Houston,5,0.08,4.2,Lenovo Tab P11,483.18
+524,1476,28/05/2023,Smartphone,Los Angeles,3,0.13,4.9,iPhone 15,979.32
+525,1681,11/04/2024,Tablet,Los Angeles,4,0.32,2,Samsung Tab S9,583.66
+526,1758,01/09/2023,Laptop,Houston,2,0.37,3,HP Spectre,1155.86
+527,1537,05/05/2024,Laptop,Phoenix,5,0.14,4.6,HP Spectre,1051.81
+528,1866,21/05/2024,Accessories,Denver,4,0.12,4.1,Wireless Mouse,60.41
+529,1817,31/12/2023,Smartwatch,Seattle,4,0.08,2.9,Fitbit Sense,290.81
+530,1920,26/04/2024,Tablet,Houston,2,0.27,4.8,Amazon Fire HD,560.87
+531,1407,20/07/2023,Smartwatch,Miami,5,0.13,1.2,Garmin Venu 3,206.58
+532,1524,03/06/2023,Accessories,Denver,4,0.4,4.7,Charger,64.62
+533,1827,25/03/2024,Laptop,Los Angeles,4,0.13,1.2,MacBook Pro,1234.51
+534,1505,15/05/2024,Smartwatch,Miami,1,0.16,3.2,Fitbit Sense,290.75
+535,1902,14/03/2023,Smartwatch,Los Angeles,4,0.24,4.6,Samsung Galaxy Watch 6,212.25
+536,1824,23/10/2023,Laptop,Los Angeles,1,0.32,2.1,Lenovo ThinkPad,1216.34
+537,1035,17/01/2023,Tablet,Denver,5,0.19,2.9,Amazon Fire HD,575.89
+538,1684,05/08/2023,Laptop,Los Angeles,5,0.17,2.3,Asus ZenBook,1156.81
+539,1019,02/03/2023,Smartwatch,Boston,5,0.4,4.8,Samsung Galaxy Watch 6,248.2
+540,1320,11/02/2023,Tablet,New York,3,0,4.3,Amazon Fire HD,414.09
+541,1775,25/01/2023,Tablet,Boston,5,0.36,3.8,Lenovo Tab P11,455.63
+542,1511,08/02/2023,Laptop,New York,4,0.06,3.4,MacBook Pro,1115.76
+543,1399,11/05/2023,Smartwatch,San Francisco,2,0.31,4.3,Samsung Galaxy Watch 6,294.51
+544,1653,12/05/2024,Accessories,San Francisco,1,0.25,2.6,Webcam,54.78
+545,1971,17/08/2023,Smartwatch,Los Angeles,3,0.14,2.8,Samsung Galaxy Watch 6,246.09
+546,1882,18/04/2023,Smartphone,Seattle,5,0.35,3.9,Xiaomi 14,961.67
+547,1470,21/06/2023,Accessories,Seattle,5,0.01,2.4,Charger,51.89
+548,1142,10/03/2024,Tablet,New York,2,0.09,1.3,Amazon Fire HD,497.29
+549,1091,22/04/2024,Accessories,Miami,2,0.23,1.3,Headphones,65.72
+550,1353,12/04/2023,Tablet,Denver,3,0.14,1.5,Amazon Fire HD,573.37
+551,1833,07/06/2024,Tablet,Los Angeles,1,0.24,4.5,Microsoft Surface Go,525.25
+552,1799,02/10/2023,Accessories,Denver,5,0.01,2.9,Wireless Mouse,64.06
+553,1726,13/02/2023,Tablet,Boston,3,0.05,3.9,iPad Air,425.26
+554,1958,17/01/2023,Tablet,Seattle,4,0.05,2.6,Samsung Tab S9,589.16
+555,1853,26/11/2023,Smartphone,Phoenix,4,0.08,2,Samsung Galaxy S24,767.73
+556,1050,22/07/2024,Smartwatch,Boston,3,0.18,2.4,Apple Watch 9,277.47
+557,1664,11/05/2024,Smartwatch,Boston,5,0.3,4.2,Amazfit GTR 4,226.48
+558,1697,12/01/2023,Smartphone,New York,3,0.36,3.5,Samsung Galaxy S24,1056.09
+559,1574,14/11/2023,Accessories,Chicago,5,0.33,4.8,Webcam,65.28
+560,1189,14/08/2024,Laptop,Boston,2,0.08,3.7,HP Spectre,1321.83
+561,1124,04/08/2023,Laptop,Los Angeles,3,0.18,3.3,Asus ZenBook,1065.15
+562,1149,05/12/2023,Laptop,Houston,5,0.08,3.4,MacBook Pro,1172.66
+563,1313,22/03/2023,Smartphone,Houston,3,0.11,4.8,OnePlus 12,942.41
+564,1569,29/04/2024,Smartphone,Los Angeles,3,0.2,4.2,Samsung Galaxy S24,997.19
+565,1341,09/01/2024,Tablet,Chicago,5,0.03,1.1,Samsung Tab S9,420.79
+566,1304,19/07/2023,Laptop,Chicago,5,0.09,3.1,HP Spectre,1421.94
+567,1691,20/06/2024,Accessories,New York,1,0.37,3.8,Wireless Mouse,69.37
+568,1681,10/04/2024,Accessories,Seattle,3,0.19,4,Webcam,54.49
+569,1837,30/03/2023,Laptop,Denver,4,0.18,1.9,Asus ZenBook,1354.92
+570,1782,25/09/2023,Laptop,Chicago,3,0.01,4.5,Lenovo ThinkPad,1208.8
+571,1053,24/07/2024,Laptop,Phoenix,3,0.1,4.8,HP Spectre,1181.67
+572,1443,03/05/2024,Smartphone,New York,5,0.35,1.9,Samsung Galaxy S24,833.2
+573,1612,21/06/2024,Smartphone,San Francisco,3,0.07,4.5,Samsung Galaxy S24,929.15
+574,1992,16/02/2023,Smartphone,Miami,3,0.17,1.4,OnePlus 12,982.76
+575,1263,15/10/2023,Smartwatch,San Francisco,4,0.01,1.2,Fitbit Sense,241.09
+576,1052,16/01/2023,Accessories,New York,5,0.19,1.5,Webcam,63.1
+577,1571,05/02/2024,Accessories,Boston,3,0.01,1.2,Headphones,64.78
+578,1619,27/03/2023,Tablet,Denver,2,0.33,4.4,Lenovo Tab P11,542.22
+579,1004,07/09/2023,Smartphone,Miami,1,0.33,1.2,Xiaomi 14,738.71
+580,1102,26/01/2024,Smartwatch,San Francisco,4,0.32,2.1,Samsung Galaxy Watch 6,285.97
+581,1195,01/12/2023,Smartwatch,Miami,3,0.11,1.4,Samsung Galaxy Watch 6,245.83
+582,1773,02/06/2024,Accessories,Phoenix,2,0.33,2.2,Headphones,54.3
+583,1876,17/05/2023,Smartphone,Phoenix,3,0.22,1.4,Samsung Galaxy S24,807.04
+584,1991,12/05/2024,Tablet,Phoenix,3,0.15,3.7,iPad Air,496.6
+585,1883,21/04/2024,Smartphone,New York,5,0.25,1.5,Google Pixel 8,1039.26
+586,1349,16/08/2024,Laptop,Denver,5,0,4.4,MacBook Pro,1141.61
+587,1046,11/08/2023,Smartphone,New York,5,0.06,4.3,iPhone 15,989.9
+588,1866,07/01/2024,Laptop,Houston,2,0.3,1.1,Asus ZenBook,1006.47
+589,1822,06/02/2024,Laptop,Boston,3,0.1,4.6,MacBook Pro,1188.51
+590,1935,18/03/2024,Tablet,Boston,1,0.24,1.1,iPad Air,598.34
+591,1819,04/05/2024,Accessories,Phoenix,4,0.15,2,Webcam,66.49
+592,1655,30/09/2023,Smartphone,Houston,5,0.34,1.1,OnePlus 12,795.79
+593,1268,09/06/2024,Laptop,Chicago,5,0.38,2.3,Dell XPS,1200.69
+594,1369,08/06/2023,Smartphone,Chicago,3,0.35,3.1,Google Pixel 8,804.1
+595,1635,01/06/2023,Accessories,Phoenix,3,0.11,4.2,Headphones,57.83
+596,1105,07/07/2023,Accessories,San Francisco,2,0.08,2.4,Keyboard,66.72
+597,1669,08/04/2023,Smartwatch,New York,2,0.19,3.8,Garmin Venu 3,277.12
+598,1658,11/05/2023,Accessories,Phoenix,5,0,1.8,Headphones,53.47
+599,1656,20/06/2023,Tablet,Seattle,3,0.01,4,Lenovo Tab P11,584.44
+600,1119,02/07/2023,Laptop,Miami,1,0.22,1.9,HP Spectre,1244.43
+601,1830,30/12/2023,Smartwatch,Boston,4,0.21,1.6,Amazfit GTR 4,237.99
+602,1786,08/02/2023,Tablet,Chicago,3,0.4,1.7,Lenovo Tab P11,500.39
+603,1603,10/06/2024,Smartphone,Los Angeles,3,0.08,1.7,iPhone 15,937.83
+604,1057,11/05/2024,Laptop,Chicago,2,0.1,3.1,MacBook Pro,1228.75
+605,1950,30/05/2024,Accessories,Boston,4,0.05,4.4,Headphones,59.67
+606,1345,15/12/2023,Laptop,Miami,5,0.37,1.3,Lenovo ThinkPad,1202.37
+607,1740,01/02/2024,Smartphone,Boston,3,0.31,3.8,Xiaomi 14,783.51
+608,1473,10/06/2023,Smartwatch,Los Angeles,5,0.33,3.6,Apple Watch 9,281.27
+609,1116,16/01/2023,Smartwatch,Phoenix,3,0.36,4.5,Samsung Galaxy Watch 6,254.18
+610,1829,07/05/2024,Smartwatch,Houston,5,0.21,2,Fitbit Sense,213.11
+611,1790,01/03/2024,Accessories,Los Angeles,4,0.18,2.8,Keyboard,66.39
+612,1126,18/04/2023,Tablet,Boston,2,0.13,4.7,Amazon Fire HD,586.49
+613,1392,25/03/2024,Tablet,Boston,4,0.24,3.6,Lenovo Tab P11,589.46
+614,1907,07/11/2023,Laptop,Seattle,1,0.18,2.6,Lenovo ThinkPad,1137.13
+615,1640,19/06/2023,Accessories,Seattle,2,0.18,1.5,Webcam,51.25
+616,1057,29/06/2024,Smartwatch,Denver,4,0.37,2,Amazfit GTR 4,251.84
+617,1633,18/02/2024,Smartwatch,Seattle,1,0.39,3.3,Fitbit Sense,211.26
+618,1512,08/09/2023,Smartphone,New York,3,0.32,3.9,Samsung Galaxy S24,1056.24
+619,1750,21/05/2023,Smartphone,Houston,3,0.3,1.5,iPhone 15,786.09
+620,1801,01/10/2023,Smartwatch,Miami,5,0.27,3.4,Samsung Galaxy Watch 6,225.28
+621,1095,20/02/2024,Smartwatch,Los Angeles,2,0.07,3.2,Amazfit GTR 4,240.66
+622,1637,08/02/2023,Accessories,Boston,3,0.02,3.1,Wireless Mouse,57.2
+623,1117,29/01/2023,Tablet,Denver,2,0.28,3.8,Samsung Tab S9,558.93
+624,1559,21/04/2024,Smartphone,Denver,3,0.29,4.3,Samsung Galaxy S24,884.27
+625,1600,14/11/2023,Tablet,Miami,5,0.02,2.3,Amazon Fire HD,434.15
+626,1487,02/09/2023,Accessories,Houston,4,0.37,4.6,Charger,54.41
+627,1236,29/09/2023,Smartwatch,Los Angeles,5,0.04,1.6,Garmin Venu 3,250.91
+628,1884,15/03/2024,Tablet,Chicago,1,0.11,1.7,iPad Air,429.49
+629,1896,27/08/2023,Smartwatch,Seattle,3,0.27,2.1,Garmin Venu 3,261.17
+630,1271,12/01/2024,Smartwatch,Phoenix,1,0.07,1.5,Amazfit GTR 4,256.57
+631,1188,23/09/2023,Laptop,Denver,1,0.02,1.9,Lenovo ThinkPad,1303.06
+632,1998,25/12/2023,Tablet,Seattle,2,0.13,1.4,Lenovo Tab P11,587.54
+633,1703,06/12/2023,Tablet,Seattle,3,0.31,4.3,iPad Air,582.45
+634,1446,24/01/2024,Smartwatch,New York,1,0.17,1.6,Fitbit Sense,294.61
+635,1580,30/07/2024,Accessories,Houston,4,0.26,4,Webcam,53.87
+636,1789,03/01/2023,Laptop,Phoenix,1,0.23,1.2,Dell XPS,1023.15
+637,1860,04/03/2024,Smartwatch,Chicago,4,0.01,4.8,Amazfit GTR 4,230.23
+638,1246,22/05/2023,Smartphone,Boston,2,0.4,3.8,iPhone 15,1042.23
+639,1962,11/01/2024,Smartphone,New York,1,0.02,1,iPhone 15,1069.94
+640,1075,20/11/2023,Laptop,Seattle,5,0.39,4.1,MacBook Pro,1372.48
+641,1153,26/05/2023,Accessories,Seattle,2,0.22,3.1,Keyboard,50.64
+642,1655,20/10/2023,Smartwatch,San Francisco,4,0.39,4.1,Apple Watch 9,294.74
+643,1434,07/03/2024,Tablet,Phoenix,2,0.05,3.1,Lenovo Tab P11,484.67
+644,1996,07/08/2024,Laptop,Phoenix,1,0.2,3.6,MacBook Pro,964.47
+645,1085,03/02/2024,Accessories,San Francisco,3,0.07,4.1,Charger,58.62
+646,1696,10/12/2023,Tablet,Phoenix,3,0.02,2.6,Amazon Fire HD,409.21
+647,1284,20/05/2023,Smartphone,Seattle,4,0.25,1,Samsung Galaxy S24,915.8
+648,1973,06/07/2023,Smartphone,Denver,4,0.08,4.4,iPhone 15,841.88
+649,1219,02/03/2023,Tablet,Los Angeles,3,0.24,2.5,Lenovo Tab P11,494.69
+650,1068,15/01/2024,Laptop,Seattle,4,0.04,3,HP Spectre,1254.32
+651,1046,15/03/2024,Smartphone,New York,2,0.13,1,Samsung Galaxy S24,1032.77
+652,1093,15/11/2023,Smartwatch,Houston,5,0.31,3,Fitbit Sense,266.19
+653,1749,29/10/2023,Tablet,San Francisco,5,0.17,4.9,Lenovo Tab P11,486.81
+654,1957,10/12/2023,Tablet,Chicago,2,0.25,2.1,Lenovo Tab P11,563.89
+655,1452,11/01/2023,Smartphone,Boston,5,0.26,2.6,iPhone 15,1046.01
+656,1203,03/03/2023,Laptop,Chicago,1,0.34,3.7,Asus ZenBook,1017.48
+657,1911,14/08/2023,Smartwatch,Seattle,2,0.13,4.3,Fitbit Sense,253.19
+658,1217,02/06/2023,Laptop,New York,4,0.27,2.7,HP Spectre,1096.57
+659,1473,17/07/2024,Accessories,Seattle,2,0.38,2.2,Keyboard,49.13
+660,1431,24/07/2024,Accessories,Houston,3,0.29,4.8,Webcam,64.05
+661,1340,06/08/2024,Smartphone,Denver,4,0.2,3.7,iPhone 15,1030.6
+662,1550,28/07/2024,Smartphone,Boston,3,0.25,1.5,iPhone 15,778.64
+663,1611,06/11/2023,Smartphone,Houston,4,0.3,1.3,OnePlus 12,1012.47
+664,1288,31/08/2023,Accessories,San Francisco,5,0.24,2.9,Charger,68.48
+665,1253,07/05/2024,Laptop,San Francisco,2,0.01,1.9,Dell XPS,1398.88
+666,1733,01/01/2024,Laptop,Seattle,1,0.08,2,Dell XPS,1087.34
+667,1356,26/11/2023,Smartphone,New York,4,0.32,4.5,OnePlus 12,1045.42
+668,1022,17/04/2023,Smartwatch,Houston,4,0.11,1.4,Apple Watch 9,232.07
+669,1761,14/08/2023,Laptop,Miami,3,0.29,3.9,Asus ZenBook,1225.12
+670,1521,06/08/2023,Accessories,New York,5,0.15,2.1,Charger,49.21
+671,1757,20/05/2024,Tablet,Denver,3,0.21,4,Microsoft Surface Go,408.78
+672,1836,16/09/2023,Tablet,San Francisco,3,0.03,3.9,Samsung Tab S9,544.07
+673,1099,31/05/2024,Tablet,Seattle,5,0.07,1,Microsoft Surface Go,488.9
+674,1801,23/02/2023,Smartwatch,Phoenix,1,0.38,3,Amazfit GTR 4,225.63
+675,1179,16/02/2023,Smartphone,San Francisco,3,0.36,1.6,Samsung Galaxy S24,788.55
+676,1222,04/06/2024,Accessories,Boston,3,0.26,4.5,Headphones,64.08
+677,1905,09/04/2023,Smartwatch,Los Angeles,4,0.18,4.5,Apple Watch 9,200.04
+678,1761,20/01/2023,Accessories,Phoenix,5,0.27,2.7,Charger,67.34
+679,1658,26/07/2024,Accessories,Seattle,2,0.25,2.8,Wireless Mouse,49.9
+680,1441,04/05/2024,Smartphone,Miami,1,0.23,2.2,OnePlus 12,788.94
+681,1607,23/02/2024,Tablet,Phoenix,1,0.02,3.9,iPad Air,477.25
+682,1768,03/03/2023,Smartphone,Boston,5,0.25,2.4,Samsung Galaxy S24,894.55
+683,1324,25/05/2023,Smartwatch,New York,4,0.31,2.1,Apple Watch 9,235.5
+684,1515,04/08/2023,Smartwatch,Miami,4,0.4,2.7,Apple Watch 9,232.07
+685,1015,03/01/2023,Smartwatch,San Francisco,5,0,1.4,Apple Watch 9,296.39
+686,1791,09/06/2023,Smartphone,Miami,4,0.29,4,Google Pixel 8,950.97
+687,1335,30/04/2023,Accessories,Houston,1,0.23,1.1,Headphones,48.56
+688,1758,30/03/2023,Accessories,Boston,1,0.17,3.6,Webcam,58.32
+689,1257,25/11/2023,Laptop,Phoenix,2,0.05,1.7,MacBook Pro,1380
+690,1496,02/08/2024,Smartwatch,Houston,5,0.16,1.9,Apple Watch 9,230.15
+691,1987,23/12/2023,Accessories,Miami,3,0.14,3.5,Wireless Mouse,50.27
+692,1895,24/09/2023,Laptop,Houston,3,0.12,5,Dell XPS,1324.02
+693,1159,19/11/2023,Accessories,Chicago,2,0.29,4.1,Wireless Mouse,62.54
+694,1474,24/06/2024,Smartwatch,Boston,2,0.28,1.9,Fitbit Sense,257.03
+695,1851,14/07/2023,Tablet,Denver,4,0.24,1.7,Amazon Fire HD,410.72
+696,1663,28/11/2023,Smartwatch,New York,2,0.38,4.5,Amazfit GTR 4,214.05
+697,1907,19/06/2023,Smartphone,Miami,2,0.14,2.8,Samsung Galaxy S24,944.12
+698,1689,04/06/2024,Accessories,Boston,3,0.1,1.5,Wireless Mouse,52.99
+699,1674,07/04/2024,Accessories,Denver,4,0.26,4.4,Webcam,60.1
+700,1379,09/02/2023,Smartphone,Denver,2,0.08,4.3,Xiaomi 14,916.16
+701,1544,20/06/2024,Smartphone,Seattle,2,0.13,4.9,OnePlus 12,822.06
+702,1928,18/09/2023,Tablet,Houston,4,0.09,4.6,Lenovo Tab P11,589.69
+703,1956,30/01/2024,Accessories,Denver,5,0.03,4.4,Charger,68.22
+704,1690,14/08/2023,Accessories,Chicago,4,0.33,1.2,Webcam,65.34
+705,1426,04/05/2023,Tablet,Boston,3,0.1,1.4,Lenovo Tab P11,415.6
+706,1612,07/02/2023,Laptop,Los Angeles,5,0.19,3.3,HP Spectre,1010.94
+707,1267,24/11/2023,Tablet,Los Angeles,1,0.02,3.1,Amazon Fire HD,498.56
+708,1834,08/09/2023,Smartwatch,Miami,4,0.28,2.8,Amazfit GTR 4,216.07
+709,1576,25/06/2023,Accessories,San Francisco,3,0.13,2.6,Headphones,71.48
+710,1416,29/03/2024,Smartphone,Houston,5,0.3,2.7,iPhone 15,777.07
+711,1167,06/02/2023,Smartwatch,San Francisco,4,0.16,3.3,Samsung Galaxy Watch 6,248.75
+712,1841,12/11/2023,Accessories,Denver,2,0.08,1,Charger,56.74
+713,1042,15/08/2024,Tablet,Boston,4,0.21,2,Lenovo Tab P11,527.88
+714,1555,24/04/2023,Smartwatch,Miami,1,0.05,3.1,Garmin Venu 3,212.9
+715,1284,09/02/2023,Accessories,Phoenix,4,0.18,3.9,Headphones,58.33
+716,1396,28/10/2023,Laptop,Denver,5,0.13,1.7,MacBook Pro,1091.86
+717,1011,12/08/2023,Laptop,Houston,5,0.36,3.2,MacBook Pro,1386.12
+718,1606,14/11/2023,Smartphone,Los Angeles,4,0.02,3.9,iPhone 15,734.61
+719,1301,15/12/2023,Accessories,Seattle,5,0.28,2.8,Wireless Mouse,69.93
+720,1897,25/04/2023,Laptop,Boston,2,0.07,1.1,MacBook Pro,1359.84
+721,1252,19/11/2023,Tablet,New York,4,0.13,2.8,Microsoft Surface Go,459.51
+722,1498,21/07/2024,Accessories,San Francisco,2,0.17,2.2,Charger,66.94
+723,1753,09/02/2023,Tablet,Miami,2,0.36,4.7,Amazon Fire HD,406.24
+724,1034,09/02/2023,Tablet,San Francisco,3,0.1,1.5,iPad Air,593.37
+725,1726,16/10/2023,Laptop,Boston,4,0.04,3.6,HP Spectre,1212.77
+726,1848,19/09/2023,Accessories,San Francisco,5,0.13,1.2,Wireless Mouse,55.28
+727,1089,04/08/2023,Smartwatch,Boston,2,0.04,2.8,Samsung Galaxy Watch 6,236.26
+728,1775,27/05/2023,Laptop,San Francisco,3,0.05,3.2,Asus ZenBook,991.87
+729,1604,02/12/2023,Laptop,Chicago,4,0.23,2.2,Asus ZenBook,1434.89
+730,1921,17/06/2023,Accessories,Phoenix,4,0.02,2.8,Keyboard,48.94
+731,1969,02/04/2023,Accessories,Denver,1,0.01,1.7,Webcam,63.72
+732,1601,19/12/2023,Tablet,Denver,1,0.29,2.2,Amazon Fire HD,488.55
+733,1417,24/07/2024,Accessories,Houston,2,0.14,3.5,Headphones,70.77
+734,1114,24/07/2024,Tablet,New York,1,0.05,2.2,iPad Air,449.2
+735,1616,29/12/2023,Laptop,New York,2,0.1,4.6,HP Spectre,1215.4
+736,1902,10/07/2024,Smartphone,Houston,5,0.26,3.5,Samsung Galaxy S24,893.65
+737,1195,11/12/2023,Smartwatch,Seattle,2,0.11,2.8,Garmin Venu 3,270.29
+738,1825,19/06/2023,Laptop,Denver,1,0.2,1.2,Asus ZenBook,992.64
+739,1500,22/12/2023,Accessories,Seattle,5,0.05,3,Wireless Mouse,52.65
+740,1625,10/07/2023,Smartwatch,Boston,1,0.24,4.1,Fitbit Sense,221.46
+741,1492,26/02/2024,Smartphone,Boston,2,0.13,2.1,iPhone 15,985.73
+742,1074,07/01/2023,Smartphone,Los Angeles,3,0.25,4.2,Xiaomi 14,788.09
+743,1412,13/05/2023,Tablet,San Francisco,4,0.32,2,Microsoft Surface Go,514.7
+744,1375,10/07/2024,Smartwatch,New York,1,0.24,4.3,Amazfit GTR 4,221.52
+745,1419,31/01/2023,Tablet,Los Angeles,2,0.12,1.3,Microsoft Surface Go,572.32
+746,1728,18/06/2024,Laptop,Phoenix,5,0.1,4.5,MacBook Pro,1412.25
+747,1276,01/03/2024,Smartwatch,Houston,1,0.13,3,Fitbit Sense,251.85
+748,1760,29/01/2024,Laptop,Houston,1,0.07,2.2,Asus ZenBook,1129.11
+749,1675,29/12/2023,Tablet,Boston,4,0.07,2.1,Microsoft Surface Go,446.81
+750,1393,12/03/2024,Smartwatch,Denver,2,0.32,2.7,Garmin Venu 3,204.98
+751,1868,04/07/2024,Tablet,Seattle,3,0.15,5,Lenovo Tab P11,453.7
+752,1456,23/03/2023,Smartwatch,New York,5,0.17,1.9,Apple Watch 9,265.42
+753,1919,22/12/2023,Tablet,Los Angeles,2,0.24,1.4,Lenovo Tab P11,506.72
+754,1191,15/09/2023,Smartphone,Seattle,5,0.24,3.3,Google Pixel 8,1059.85
+755,1738,11/08/2024,Tablet,Los Angeles,1,0.03,3,Lenovo Tab P11,479.26
+756,1688,07/06/2024,Smartphone,San Francisco,4,0.33,3.1,Xiaomi 14,969.79
+757,1098,22/10/2023,Tablet,Phoenix,4,0.07,3.7,Microsoft Surface Go,497.86
+758,1547,12/08/2023,Smartwatch,Phoenix,3,0.29,2.1,Samsung Galaxy Watch 6,251.26
+759,1977,08/06/2024,Smartwatch,Seattle,4,0.31,4.6,Apple Watch 9,226.78
+760,1998,15/02/2023,Smartwatch,Seattle,1,0.29,2.7,Garmin Venu 3,245.5
+761,1095,23/04/2023,Accessories,Seattle,3,0.23,1.5,Headphones,59.3
+762,1663,21/08/2023,Laptop,Los Angeles,2,0.01,4,Dell XPS,1299.19
+763,1662,17/01/2023,Smartwatch,San Francisco,4,0.14,3.6,Apple Watch 9,294.06
+764,1189,26/12/2023,Smartphone,Chicago,3,0.24,2.3,Samsung Galaxy S24,838.56
+765,1735,11/08/2023,Smartwatch,Seattle,1,0.15,3.5,Garmin Venu 3,204.22
+766,1036,23/03/2024,Accessories,Denver,5,0.35,1.9,Headphones,59.91
+767,1779,31/12/2023,Smartphone,New York,5,0.12,2.8,OnePlus 12,916.01
+768,1368,22/11/2023,Accessories,New York,1,0.12,4.6,Keyboard,52.04
+769,1694,11/04/2024,Smartphone,Los Angeles,1,0.11,1.5,Xiaomi 14,993.77
+770,1524,18/02/2024,Tablet,Seattle,5,0.13,2.5,iPad Air,596.99
+771,1278,30/03/2024,Laptop,Boston,3,0.22,4.3,Lenovo ThinkPad,1413.97
+772,1216,08/08/2024,Laptop,Houston,5,0.28,4.9,Asus ZenBook,1054.61
+773,1866,21/08/2023,Accessories,Chicago,1,0.27,2.8,Keyboard,69.01
+774,1872,12/08/2023,Laptop,Denver,4,0.32,3,HP Spectre,1298.16
+775,1797,16/02/2024,Accessories,San Francisco,2,0.35,3.3,Wireless Mouse,58.89
+776,1272,25/07/2024,Accessories,Boston,4,0.33,4.7,Headphones,60.97
+777,1880,01/12/2023,Accessories,Phoenix,4,0.01,4.4,Charger,68.39
+778,1061,10/08/2023,Laptop,Boston,1,0.29,1.7,Asus ZenBook,1190.46
+779,1595,06/02/2023,Accessories,Los Angeles,5,0.08,2.7,Wireless Mouse,56.96
+780,1879,05/10/2023,Laptop,Chicago,3,0.05,2.9,HP Spectre,1196.76
+781,1728,15/07/2023,Accessories,Miami,4,0.26,4.2,Keyboard,61.9
+782,1341,28/04/2024,Smartwatch,Miami,5,0.13,3.4,Garmin Venu 3,218.91
+783,1396,30/08/2023,Accessories,Seattle,3,0.02,3.6,Webcam,69.62
+784,1698,20/11/2023,Smartphone,Seattle,4,0.06,5,OnePlus 12,962.71
+785,1018,11/07/2023,Accessories,Los Angeles,3,0,1.3,Wireless Mouse,63.2
+786,1176,17/01/2023,Tablet,San Francisco,5,0.36,1.9,iPad Air,419.9
+787,1611,07/06/2024,Accessories,Seattle,2,0.01,2.6,Keyboard,62.5
+788,1395,05/02/2024,Smartphone,Houston,5,0.08,2.4,OnePlus 12,763.55
+789,1444,22/01/2023,Smartphone,Chicago,1,0.17,1.1,iPhone 15,748.33
+790,1232,18/04/2024,Laptop,Los Angeles,3,0.14,1.4,MacBook Pro,1213.11
+791,1914,30/04/2023,Smartwatch,New York,2,0.36,3.7,Samsung Galaxy Watch 6,240.28
+792,1075,29/07/2023,Accessories,Phoenix,3,0.02,4.5,Webcam,62.13
+793,1264,02/11/2023,Laptop,Los Angeles,3,0.2,3.1,Lenovo ThinkPad,1002.83
+794,1454,27/09/2023,Smartwatch,Los Angeles,4,0.27,3.2,Garmin Venu 3,243.1
+795,1795,12/10/2023,Accessories,Miami,1,0.37,2,Headphones,52.19
+796,1717,15/08/2023,Tablet,Denver,3,0.25,4.1,Samsung Tab S9,597.42
+797,1734,16/01/2024,Accessories,San Francisco,5,0.32,4,Wireless Mouse,61.47
+798,1383,04/04/2024,Smartphone,Denver,5,0.03,3.4,Xiaomi 14,967.48
+799,1563,07/01/2023,Smartphone,Houston,4,0.15,1.9,Samsung Galaxy S24,837.15
+800,1850,29/01/2023,Tablet,New York,1,0.15,1.4,iPad Air,418.95
+801,1505,02/02/2023,Laptop,Miami,1,0.35,1.3,MacBook Pro,1428.42
+802,1366,20/03/2023,Smartwatch,New York,5,0.06,3.4,Garmin Venu 3,228.63
+803,1143,03/04/2024,Accessories,Houston,2,0.06,4.3,Headphones,58.17
+804,1884,23/07/2024,Smartphone,Denver,4,0.13,4.4,Samsung Galaxy S24,953.95
+805,1068,21/06/2024,Laptop,Los Angeles,4,0.02,2.9,Dell XPS,971.85
+806,1098,26/04/2024,Tablet,Seattle,5,0.07,4.1,Amazon Fire HD,562.05
+807,1395,05/03/2024,Smartphone,Seattle,5,0.39,4.8,Xiaomi 14,913.17
+808,1024,12/10/2023,Tablet,Boston,2,0.17,2.1,Amazon Fire HD,455.64
+809,1947,30/05/2024,Accessories,Phoenix,2,0.25,2.6,Headphones,49.48
+810,1890,09/04/2023,Smartwatch,San Francisco,1,0.29,4.7,Garmin Venu 3,216.25
+811,1468,01/02/2024,Smartphone,Houston,4,0.15,2.4,Xiaomi 14,1042.21
+812,1483,03/05/2024,Smartphone,Phoenix,4,0.06,4.7,iPhone 15,966.97
+813,1564,08/02/2023,Accessories,San Francisco,5,0.08,4.9,Keyboard,54
+814,1150,28/09/2023,Laptop,Phoenix,1,0.13,3.6,Lenovo ThinkPad,991.49
+815,1143,06/06/2023,Smartwatch,Denver,4,0.25,4.3,Amazfit GTR 4,269.06
+816,1568,16/03/2023,Smartphone,San Francisco,1,0.16,4,Google Pixel 8,926.07
+817,1038,10/05/2023,Smartwatch,Denver,1,0,3.8,Garmin Venu 3,240.45
+818,1108,25/03/2023,Smartphone,Los Angeles,5,0.21,2.2,Google Pixel 8,850.9
+819,1692,22/01/2023,Smartwatch,Miami,1,0.37,1.2,Amazfit GTR 4,221.68
+820,1041,03/04/2024,Tablet,Denver,2,0.32,2.4,Samsung Tab S9,533.92
+821,1185,22/06/2024,Smartphone,Seattle,2,0.33,3.7,Samsung Galaxy S24,1069.44
+822,1934,17/01/2024,Smartwatch,Phoenix,3,0.32,1.4,Fitbit Sense,217.57
+823,1397,15/03/2024,Laptop,Boston,5,0.13,1,Dell XPS,1246.62
+824,1222,21/01/2023,Tablet,Chicago,3,0.31,1.6,Lenovo Tab P11,484.84
+825,1633,30/10/2023,Tablet,San Francisco,2,0.06,3.9,Amazon Fire HD,489.34
+826,1132,25/03/2023,Laptop,Houston,3,0.26,4.9,MacBook Pro,1081.99
+827,1162,28/03/2024,Smartwatch,Boston,5,0.26,4.9,Samsung Galaxy Watch 6,282.51
+828,1214,22/01/2024,Accessories,Seattle,5,0.01,3,Keyboard,59.65
+829,1732,21/05/2024,Laptop,Denver,1,0.32,4.5,Dell XPS,1220.83
+830,1234,14/09/2023,Smartwatch,Miami,4,0.36,3.9,Apple Watch 9,230.48
+831,1842,23/07/2024,Laptop,Los Angeles,1,0.11,3,Asus ZenBook,1047.27
+832,1657,10/06/2024,Laptop,Chicago,5,0.32,3.3,Lenovo ThinkPad,1001.24
+833,1750,11/06/2023,Smartphone,New York,2,0.03,1.5,Google Pixel 8,977.08
+834,1587,12/06/2023,Smartwatch,Boston,2,0.24,4.8,Garmin Venu 3,219.62
+835,1008,07/06/2024,Accessories,Miami,1,0.19,2.4,Keyboard,64.56
+836,1073,28/09/2023,Smartphone,New York,5,0.22,2.8,iPhone 15,860.54
+837,1953,06/05/2024,Laptop,Chicago,2,0.37,3.7,HP Spectre,1159.57
+838,1491,27/07/2023,Laptop,Houston,5,0.35,2.3,HP Spectre,1185.21
+839,1912,22/06/2024,Laptop,Houston,2,0.31,2,Dell XPS,1136.5
+840,1252,06/08/2024,Smartwatch,Phoenix,5,0.11,3.5,Fitbit Sense,210.06
+841,1229,01/03/2023,Smartwatch,Chicago,3,0.36,1.1,Samsung Galaxy Watch 6,230.96
+842,1518,05/03/2024,Smartphone,Chicago,5,0.04,3.9,Google Pixel 8,958.94
+843,1173,05/11/2023,Accessories,New York,5,0.34,3.1,Webcam,63.98
+844,1652,03/06/2024,Smartphone,Miami,1,0.13,3.4,Samsung Galaxy S24,823.04
+845,1167,13/08/2024,Tablet,San Francisco,3,0.02,3.5,Microsoft Surface Go,492.02
+846,1169,27/01/2023,Laptop,New York,4,0.27,3.1,HP Spectre,1052.85
+847,1392,15/07/2024,Laptop,Los Angeles,1,0.09,3.3,Lenovo ThinkPad,1060.98
+848,1945,18/07/2023,Laptop,Houston,4,0.1,3.7,Lenovo ThinkPad,971.06
+849,1794,22/01/2024,Smartphone,Houston,2,0.12,4,Google Pixel 8,1042.83
+850,1633,15/12/2023,Smartphone,Phoenix,4,0.03,3.9,iPhone 15,795.85
+851,1193,19/06/2024,Laptop,Los Angeles,5,0.07,4.5,HP Spectre,1069.22
+852,1516,13/01/2024,Smartphone,Houston,4,0,1.8,Samsung Galaxy S24,820.66
+853,1028,11/07/2024,Smartwatch,New York,1,0.18,2.6,Fitbit Sense,212.74
+854,1164,10/06/2024,Smartwatch,Los Angeles,1,0.03,4.8,Fitbit Sense,263.93
+855,1421,02/06/2023,Smartphone,New York,4,0.27,2.6,iPhone 15,747.05
+856,1338,25/07/2023,Laptop,San Francisco,1,0.09,1.5,MacBook Pro,1024.42
+857,1647,30/03/2024,Smartphone,San Francisco,1,0.38,3.1,OnePlus 12,952.11
+858,1495,30/09/2023,Smartphone,Houston,4,0.35,1.4,Xiaomi 14,842.28
+859,1364,24/08/2023,Smartphone,Houston,3,0.12,1.8,iPhone 15,974.86
+860,1832,04/06/2024,Tablet,Miami,3,0.31,5,Amazon Fire HD,511.48
+861,1341,15/05/2024,Smartwatch,San Francisco,2,0.32,3.2,Amazfit GTR 4,225.6
+862,1499,27/04/2023,Accessories,Boston,1,0.39,2.1,Headphones,63.62
+863,1656,21/01/2024,Accessories,Boston,4,0.24,5,Headphones,50.79
+864,1510,10/12/2023,Tablet,Phoenix,1,0.03,4.9,Samsung Tab S9,507.28
+865,1326,06/08/2024,Smartphone,San Francisco,5,0.26,2.8,Xiaomi 14,877.37
+866,1216,30/01/2024,Tablet,New York,1,0.25,2,Lenovo Tab P11,453.57
+867,1300,05/03/2023,Tablet,New York,1,0.26,4.4,Lenovo Tab P11,520.8
+868,1131,13/03/2023,Laptop,Seattle,3,0.12,3.9,MacBook Pro,1378.24
+869,1803,01/10/2023,Smartwatch,Los Angeles,4,0.34,3.7,Garmin Venu 3,299.89
+870,1069,16/11/2023,Accessories,Denver,1,0.38,4.6,Headphones,62.59
+871,1251,04/12/2023,Smartphone,Boston,3,0.09,3.8,iPhone 15,865.69
+872,1414,01/01/2024,Accessories,Houston,2,0.04,2.1,Wireless Mouse,53.4
+873,1786,09/05/2024,Accessories,Phoenix,3,0.08,3.8,Webcam,54.17
+874,1444,15/06/2023,Smartwatch,Denver,3,0.33,2.2,Amazfit GTR 4,247.95
+875,1875,27/06/2024,Accessories,Chicago,3,0.27,4,Keyboard,56.81
+876,1181,11/01/2023,Accessories,Phoenix,1,0.25,3.5,Wireless Mouse,69.93
+877,1166,28/10/2023,Tablet,Chicago,1,0.16,1.3,iPad Air,473.66
+878,1090,12/04/2023,Smartwatch,San Francisco,2,0.23,3.1,Garmin Venu 3,237.34
+879,1713,29/02/2024,Laptop,Chicago,5,0.12,2.4,Asus ZenBook,1144.1
+880,1857,27/01/2024,Smartphone,Chicago,5,0.19,2.3,Xiaomi 14,1021.18
+881,1530,02/08/2023,Accessories,Miami,5,0.32,3.4,Webcam,63.62
+882,1038,29/03/2023,Smartphone,Miami,2,0.39,2.3,iPhone 15,941.1
+883,1125,06/07/2024,Laptop,Miami,5,0.37,4.1,MacBook Pro,1120.39
+884,1450,05/02/2024,Smartphone,San Francisco,5,0.37,1.3,iPhone 15,1014.45
+885,1172,10/08/2024,Laptop,Denver,3,0.16,3.6,Asus ZenBook,978.41
+886,1652,15/02/2023,Tablet,Phoenix,1,0.19,4.2,iPad Air,574.16
+887,1753,07/04/2024,Accessories,Phoenix,1,0.28,3.7,Keyboard,60.31
+888,1219,14/08/2024,Laptop,Houston,3,0.37,3,Lenovo ThinkPad,1151.16
+889,1637,06/11/2023,Smartphone,Miami,3,0.06,4.8,iPhone 15,898.98
+890,1057,27/03/2023,Accessories,San Francisco,3,0.12,2.2,Webcam,64.02
+891,1659,02/04/2023,Tablet,Houston,1,0.06,1.1,Lenovo Tab P11,402.55
+892,1475,30/08/2023,Accessories,Los Angeles,5,0.24,2.7,Webcam,68.92
+893,1455,02/01/2023,Laptop,Houston,3,0.12,1.1,HP Spectre,1174.43
+894,1828,13/08/2023,Tablet,Denver,2,0.13,4.8,Amazon Fire HD,468.59
+895,1894,11/08/2024,Smartphone,Boston,3,0.03,1.8,iPhone 15,769.77
+896,1360,26/04/2023,Tablet,Chicago,4,0.14,4.2,Microsoft Surface Go,487.89
+897,1934,13/04/2023,Tablet,Miami,3,0.34,4.1,Lenovo Tab P11,499.26
+898,1000,13/07/2023,Smartwatch,Boston,1,0.09,1.9,Samsung Galaxy Watch 6,240.36
+899,1386,15/06/2023,Tablet,Houston,3,0.28,3.5,Microsoft Surface Go,535.73
+900,1972,31/03/2023,Tablet,San Francisco,4,0.25,1.2,iPad Air,484.18
+901,1347,02/05/2023,Accessories,Chicago,2,0.35,2.9,Webcam,71.07
+902,1189,23/05/2023,Smartphone,Phoenix,5,0.05,1.1,Samsung Galaxy S24,935.74
+903,1504,16/04/2023,Accessories,New York,3,0.39,4.7,Headphones,67.38
+904,1190,03/03/2024,Accessories,Chicago,4,0.23,4.9,Charger,50.62
+905,1507,01/11/2023,Laptop,Denver,4,0.4,1.9,Asus ZenBook,1150.7
+906,1368,13/11/2023,Accessories,Denver,2,0.36,1.8,Keyboard,56.08
+907,1408,09/01/2023,Smartwatch,Houston,1,0.09,4,Apple Watch 9,256.95
+908,1823,14/03/2023,Smartwatch,Los Angeles,3,0.02,2,Fitbit Sense,286.11
+909,1928,25/12/2023,Laptop,Denver,4,0.1,4.6,MacBook Pro,997.6
+910,1933,11/08/2023,Smartphone,Denver,2,0.21,3.3,OnePlus 12,746.13
+911,1116,20/02/2024,Smartphone,San Francisco,5,0.07,2.4,Google Pixel 8,1026.11
+912,1133,06/07/2024,Accessories,Houston,4,0.07,4.3,Charger,53.11
+913,1057,05/01/2024,Accessories,Chicago,2,0.19,3,Keyboard,64.05
+914,1555,21/09/2023,Accessories,Los Angeles,1,0.01,4.6,Charger,61.03
+915,1684,14/11/2023,Smartphone,Boston,1,0.05,4.7,Xiaomi 14,1019.84
+916,1671,25/03/2023,Tablet,New York,4,0.17,1.7,Microsoft Surface Go,425.02
+917,1172,14/11/2023,Smartwatch,Miami,4,0.03,1,Apple Watch 9,212.98
+918,1828,21/04/2023,Tablet,Phoenix,3,0.16,4.9,Microsoft Surface Go,511.36
+919,1814,08/09/2023,Tablet,Denver,2,0.19,4.6,Amazon Fire HD,589.28
+920,1148,18/01/2024,Smartphone,Houston,4,0.18,1.2,OnePlus 12,869.4
+921,1079,07/01/2023,Tablet,Miami,3,0.35,4.3,Lenovo Tab P11,465.39
+922,1885,03/04/2024,Laptop,Phoenix,3,0.21,2.8,Asus ZenBook,1251.21
+923,1212,25/03/2023,Accessories,Phoenix,4,0.19,2,Charger,70.33
+924,1202,27/07/2023,Laptop,Boston,1,0.16,4.5,MacBook Pro,1361.73
+925,1763,25/01/2024,Smartwatch,Boston,2,0.33,1.8,Apple Watch 9,299.55
+926,1228,10/11/2023,Accessories,Boston,2,0.36,4.8,Headphones,48.54
+927,1675,22/01/2023,Tablet,Seattle,1,0.34,1.8,Microsoft Surface Go,422.57
+928,1226,14/02/2024,Smartwatch,Seattle,4,0.27,3.5,Samsung Galaxy Watch 6,260.95
+929,1658,29/05/2024,Accessories,Phoenix,2,0.05,1.9,Wireless Mouse,67.69
+930,1531,07/05/2023,Tablet,Boston,4,0.11,3.2,Lenovo Tab P11,457.05
+931,1440,14/01/2023,Laptop,San Francisco,4,0.02,3.7,Lenovo ThinkPad,1074.82
+932,1401,12/01/2023,Accessories,Denver,3,0.37,1.8,Charger,66.89
+933,1046,28/03/2023,Tablet,Miami,1,0.26,3.1,Lenovo Tab P11,411.28
+934,1232,07/06/2024,Laptop,Miami,4,0.3,2.9,MacBook Pro,1137.3
+935,1304,20/06/2024,Smartwatch,Seattle,5,0.12,1.3,Fitbit Sense,250.58
+936,1525,28/10/2023,Smartwatch,Phoenix,1,0.34,4.3,Garmin Venu 3,256.03
+937,1142,31/08/2023,Smartwatch,Houston,2,0.1,2.3,Samsung Galaxy Watch 6,272.86
+938,1414,02/05/2023,Smartwatch,Chicago,3,0,3.3,Apple Watch 9,235.48
+939,1512,27/05/2023,Smartphone,Chicago,2,0.15,3.1,iPhone 15,940.57
+940,1372,20/07/2024,Accessories,Seattle,2,0.23,3.1,Charger,62.05
+941,1565,22/12/2023,Accessories,Houston,1,0.19,1.4,Charger,61.14
+942,1885,05/11/2023,Smartphone,Seattle,2,0.34,2.7,OnePlus 12,950.57
+943,1258,15/10/2023,Tablet,Chicago,4,0.04,2.8,iPad Air,451.89
+944,1655,03/11/2023,Tablet,Houston,2,0.22,3.9,iPad Air,416.93
+945,1470,16/08/2024,Smartwatch,Boston,3,0.21,4.4,Apple Watch 9,211.93
+946,1952,02/07/2024,Laptop,Phoenix,3,0.11,3.2,Dell XPS,1067.8
+947,1970,18/12/2023,Tablet,Miami,5,0.33,1.3,Lenovo Tab P11,500.04
+948,1011,08/11/2023,Laptop,San Francisco,3,0.3,1.9,MacBook Pro,1363.41
+949,1329,28/02/2023,Accessories,Los Angeles,2,0.29,1.7,Keyboard,64.83
+950,1735,04/02/2023,Laptop,Phoenix,3,0.35,1.5,HP Spectre,1338.74
+951,1783,20/03/2024,Accessories,Boston,1,0.29,2.5,Headphones,56.42
+952,1967,03/04/2023,Smartphone,Chicago,3,0.09,1.9,iPhone 15,865.68
+953,1357,26/07/2023,Smartphone,Boston,4,0.28,1.9,iPhone 15,861.73
+954,1971,19/12/2023,Smartwatch,Seattle,1,0.12,1.2,Amazfit GTR 4,219.19
+955,1407,28/11/2023,Tablet,Houston,5,0.1,1.1,Microsoft Surface Go,412.24
+956,1667,08/06/2023,Smartwatch,Miami,4,0.03,1.4,Garmin Venu 3,259.09
+957,1372,24/01/2023,Accessories,Denver,2,0.3,1.7,Wireless Mouse,71.74
+958,1007,08/02/2024,Smartwatch,Seattle,2,0.28,2.7,Garmin Venu 3,216.68
+959,1121,30/05/2024,Laptop,Phoenix,2,0.09,3,Lenovo ThinkPad,982.41
+960,1347,30/12/2023,Accessories,Seattle,4,0.3,1.6,Keyboard,66.71
+961,1675,17/01/2024,Smartphone,Phoenix,4,0.37,2.7,iPhone 15,810.93
+962,1089,15/06/2024,Tablet,Denver,4,0.04,2.4,Lenovo Tab P11,565.93
+963,1647,01/06/2023,Accessories,New York,1,0.09,1.7,Wireless Mouse,64.89
+964,1697,15/07/2024,Accessories,Miami,1,0.3,1,Charger,70.7
+965,1315,24/02/2024,Laptop,San Francisco,2,0.11,2.9,HP Spectre,1156.29
+966,1177,07/09/2023,Tablet,San Francisco,3,0.25,3.7,Microsoft Surface Go,532.39
+967,1539,27/04/2023,Smartphone,Los Angeles,2,0.03,1.9,Samsung Galaxy S24,887.35
+968,1731,26/05/2024,Accessories,Boston,5,0.18,1.5,Charger,63.13
+969,1868,31/07/2024,Accessories,New York,1,0.3,4.5,Wireless Mouse,58.79
+970,1040,01/12/2023,Laptop,San Francisco,4,0.27,2.1,Asus ZenBook,1050.54
+971,1739,22/02/2024,Smartwatch,Seattle,1,0.33,1.9,Apple Watch 9,250.79
+972,1703,22/10/2023,Smartphone,Boston,4,0.35,4.4,Samsung Galaxy S24,910.29
+973,1922,06/01/2024,Tablet,New York,5,0.31,4.3,Microsoft Surface Go,562.12
+974,1501,05/07/2023,Accessories,Houston,5,0.27,2.8,Webcam,65.65
+975,1958,03/09/2023,Accessories,Houston,1,0.01,3,Webcam,63.93
+976,1144,25/09/2023,Smartphone,Boston,4,0.21,1.9,OnePlus 12,760.82
+977,1200,25/08/2023,Smartwatch,Phoenix,5,0.02,1.3,Amazfit GTR 4,272.06
+978,1928,13/06/2024,Accessories,Phoenix,2,0.32,3.3,Charger,60.01
+979,1723,05/07/2024,Smartphone,Seattle,2,0.13,1.4,Xiaomi 14,1041.88
+980,1460,21/01/2023,Laptop,New York,4,0.22,2.8,Dell XPS,1401.54
+981,1731,03/06/2024,Smartwatch,New York,1,0.11,4.8,Samsung Galaxy Watch 6,205.52
+982,1751,10/04/2023,Tablet,Boston,5,0.31,4.8,Amazon Fire HD,564.13
+983,1924,22/04/2024,Accessories,Chicago,1,0.35,2,Wireless Mouse,48.9
+984,1908,21/08/2024,Smartphone,Houston,2,0.16,3.5,OnePlus 12,852.18
+985,1557,25/10/2023,Laptop,New York,5,0.35,2.9,Dell XPS,1220.3
+986,1546,09/06/2024,Tablet,Boston,1,0.11,4.5,Microsoft Surface Go,429.62
+987,1252,30/11/2023,Smartphone,Denver,3,0.21,2.1,OnePlus 12,988.67
+988,1389,02/01/2023,Smartphone,Los Angeles,4,0.34,1,Xiaomi 14,723.01
+989,1593,10/01/2024,Tablet,Denver,4,0.13,1.7,Amazon Fire HD,433.72
+990,1882,20/10/2023,Laptop,Miami,3,0.38,2.4,Lenovo ThinkPad,1238.78
+991,1255,06/07/2024,Laptop,Seattle,2,0.05,2.3,Dell XPS,1302.91
+992,1708,14/11/2023,Smartwatch,New York,5,0.01,4.2,Fitbit Sense,291.66
+993,1814,16/05/2024,Accessories,Miami,4,0.36,3.7,Wireless Mouse,64.93
+994,1920,16/01/2024,Tablet,San Francisco,3,0.03,2.2,Samsung Tab S9,534.36
+995,1449,14/01/2023,Tablet,Miami,3,0.4,2.8,Amazon Fire HD,478.87
+996,1009,18/05/2024,Tablet,Boston,2,0.38,1.4,Samsung Tab S9,400.26
+997,1823,19/08/2023,Laptop,New York,2,0.05,4.6,MacBook Pro,1017.68
+998,1797,25/03/2023,Accessories,Los Angeles,1,0.22,4.7,Wireless Mouse,60.83
+999,1241,10/05/2023,Smartwatch,Boston,4,0.07,4.9,Fitbit Sense,267.51
+1000,1250,25/05/2023,Smartphone,Boston,1,0.17,4.5,Xiaomi 14,870.28
